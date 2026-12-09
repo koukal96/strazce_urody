@@ -1,0 +1,29 @@
+# Strážce úrody – Bc. Jan Koukal
+
+> Specialista na letecké snímkování dronem, precizní zemědělství, multispektrální monitoring porostů, výpočty kubatur a 3D fotogrammetrii (PIX4D) se sídlem v Lošticích v Olomouckém kraji.
+
+## Základní údaje
+- **Značka:** Strážce úrody
+- **Provozovatel:** Bc. Jan Koukal (IČO: 21225753)
+- **Oblast působení:** Loštice, Mohelnice, Zábřeh, Šumperk, Olomoucký kraj a dle zakázky celá Česká republika
+- **Oprávnění:** Komerční pilot bezpilotních letadel ÚCL (kategorie A1/A3 a A2)
+- **Web:** https://strazce-urody.cz/
+- **Telefon / WhatsApp:** +420 604 353 393
+- **E-mail:** info@strazce-urody.cz
+
+## Hlavní služby
+- **Multispektrální monitoring polí a porostů (NDVI, NDRE, GNDVI):** Včasné odhalení stresu porostu, nemocí, zamokření a rozdílů ve vitalitě.
+- **Variabilní dávkování hnojiv (VRA):** Přesné aplikační mapy pro efektivní úsporu hnojiv a vyšší výnos.
+- **Fotogrammetrie, kubatury a 3D modely (PIX4D):** Ortofotomapy s RTK přesností 2–5 cm, výpočty objemů hromad materiálu (štěrk, písek, zemina, výkopy, lomy) a 3D modely staveb, střech i terénu.
+- **Digitální model terénu (DMT):** Podklady pro řešení eroze, odvodnění a plánování terénních úprav.
+- **Kontrola závlah termokamerou:** Odhalování úniků vody, ucpaných trysek a nerovnoměrného zavlažování.
+- **Lesnictví a reporty škod:** Dokumentace a přesné podklady škod po zvěři, kroupách či vodě pro zemědělce, SZIF a pojišťovny.
+- **Poznámka k LiDARu:** Klasický letecký LiDAR aktuálně neprovozujeme; většinu úloh řešíme přesnou RTK fotogrammetrií v PIX4D.
+
+## Klíčové stránky a reference
+- [Úvod a přehled služeb](https://strazce-urody.cz/)
+- [O mně – Bc. Jan Koukal](https://strazce-urody.cz/o-mne/)
+- [Novinky, fotogalerie a rozhovor v Českém rozhlase Olomouc](https://strazce-urody.cz/novinky/)
+- [Český rozhlas Olomouc: „Z nebe hlídám vaše pole, abych ochránil vaši práci i výnos“](https://olomouc.rozhlas.cz/z-nebe-hlidam-vase-pole-abych-ochranil-vasi-praci-i-vynos-rika-zemedelcum-9660522)
+- [Ukázky interaktivních 3D modelů](https://koukal96.github.io/3D/)
+- [Kontakt a poptávkový formulář](https://strazce-urody.cz/kontakt/)
