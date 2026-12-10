@@ -3497,35 +3497,41 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     // =========================================================
-    // REAL TRANSPARENT OWL FLIGHT (runs silently on EVERY page!)
-    // Flies from left near "Strážce Úrody" logo -> lands above SOVA AI
-    // -> shows "Ahoj, jak ti mohu pomoci?" -> rolls cleanly into SOVA AI
+    // REAL TRANSPARENT OWL FLIGHT (v36 - 100% bulletproof across ALL pages!)
+    // Flies smoothly across the full screen from near the Strážce Úrody logo
+    // directly onto SOVA AI -> "Ahoj, jak ti mohu pomoci?" -> rolls into SOVA AI
     // =========================================================
     if (!winEl.classList.contains("is-open")) {
       setTimeout(function () {
         if (winEl.classList.contains("is-open")) return;
+        var oldStage = document.getElementById("v35-owl-stage");
+        if (oldStage) oldStage.remove();
+        var oldSp = document.getElementById("v35-owl-speech");
+        if (oldSp) oldSp.remove();
+
         var logoEl = document.querySelector("header.framer-v4s4P a.framer-usrhoq");
-        var logoRect = logoEl ? logoEl.getBoundingClientRect() : { left: 20, bottom: 54 };
-        var targetRect = openBtn.getBoundingClientRect();
-        if (!targetRect || targetRect.width === 0) return;
+        var logoRect = logoEl ? logoEl.getBoundingClientRect() : { left: 20, bottom: 56 };
+        var initTarget = openBtn.getBoundingClientRect();
+        if (!initTarget || initTarget.width === 0) return;
 
         var isMob = window.innerWidth <= 768;
         var owlW = isMob ? 128 : 170;
         var owlH = isMob ? 72 : 96;
 
-        // Start left near Strážce Úrody logo in top header
-        var startX = Math.max(4, logoRect.left - 4);
-        var startY = Math.max(42, logoRect.bottom - 10);
-
-        // Talons in Frame 0 sit at ~40% X and ~90% Y of the transparent canvas -> land directly atop SOVA AI!
-        var endX = Math.min(window.innerWidth - owlW + 32, targetRect.left + targetRect.width * 0.5 - owlW * 0.40);
-        var endY = Math.max(54, targetRect.top - owlH * 0.88 + 4);
+        // Start cleanly near the Strážce Úrody logo on the left (never clipped at top)
+        var startX = Math.max(8, logoRect.left + 4);
+        var startY = Math.max(58, logoRect.bottom + 2);
 
         var stage = document.createElement("div");
         stage.id = "v35-owl-stage";
         stage.setAttribute("aria-hidden", "true");
-        stage.style.transform = "translate3d(" + startX + "px," + startY + "px,0) scale(0.84)";
-        stage.style.opacity = "0";
+        stage.style.setProperty("position", "fixed", "important");
+        stage.style.setProperty("left", "0px", "important");
+        stage.style.setProperty("top", "0px", "important");
+        stage.style.setProperty("z-index", "9998", "important");
+        stage.style.setProperty("pointer-events", "none", "important");
+        stage.style.setProperty("transform", "translate3d(" + startX + "px," + startY + "px,0) scale(0.84)", "important");
+        stage.style.setProperty("opacity", "0.01", "important");
 
         var img = document.createElement("img");
         img.id = "v35-owl-img";
@@ -3534,28 +3540,49 @@ document.addEventListener("DOMContentLoaded", function () {
         stage.appendChild(img);
         document.body.appendChild(stage);
 
-        var midX1 = startX + (endX - startX) * 0.16;
-        var midY1 = startY + 26;
-        var midX2 = startX + (endX - startX) * 0.58;
-        var midY2 = startY + (endY - startY) * 0.42 - 18;
+        var durationMs = isMob ? 4200 : 5400;
+        var t0 = null;
 
-        var anim = stage.animate([
-          { transform: "translate3d(" + startX + "px," + startY + "px,0) scale(0.80)", opacity: 0 },
-          { transform: "translate3d(" + midX1 + "px," + midY1 + "px,0) scale(0.96)", opacity: 1, offset: 0.14 },
-          { transform: "translate3d(" + midX2 + "px," + midY2 + "px,0) scale(1.03)", opacity: 1, offset: 0.58 },
-          { transform: "translate3d(" + endX + "px," + endY + "px,0) scale(1)", opacity: 1 }
-        ], {
-          duration: 5400,
-          easing: "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
-          fill: "forwards"
-        });
+        function easeInOutQuad(t) {
+          return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        }
 
-        anim.onfinish = function () {
+        function stepFlight(ts) {
           if (winEl.classList.contains("is-open")) {
             if (stage.parentNode) stage.remove();
             return;
           }
-          // Switch smoothly to perched frame right above SOVA AI
+          if (t0 === null) t0 = ts;
+          var p = Math.min(1, (ts - t0) / durationMs);
+          var e = easeInOutQuad(p);
+
+          // Live target rect so even if user resizes/scrolls, owl lands dead-center above SOVA AI
+          var tr = openBtn.getBoundingClientRect();
+          var endX = Math.min(window.innerWidth - owlW + 30, tr.left + tr.width * 0.5 - owlW * 0.40);
+          var endY = Math.max(58, tr.top - owlH * 0.88 + 4);
+
+          // Smooth gentle swooping arc across the entire viewport
+          var arcLift = Math.sin(p * Math.PI) * (isMob ? -36 : -68);
+          var curX = startX + (endX - startX) * e;
+          var curY = startY + (endY - startY) * e + arcLift;
+          var curScale = 0.82 + 0.22 * Math.sin(p * Math.PI * 0.85) + 0.18 * e * (1 - 0.15);
+          if (curScale > 1.06) curScale = 1.06;
+          if (p > 0.85) curScale = 1.0 + (1.0 - p) * 0.25;
+          var curOpacity = p < 0.12 ? Math.max(0.01, p / 0.12) : 1;
+
+          stage.style.setProperty(
+            "transform",
+            "translate3d(" + curX.toFixed(1) + "px," + curY.toFixed(1) + "px,0) scale(" + curScale.toFixed(3) + ")",
+            "important"
+          );
+          stage.style.setProperty("opacity", curOpacity.toFixed(3), "important");
+
+          if (p < 1) {
+            requestAnimationFrame(stepFlight);
+            return;
+          }
+
+          // Landed directly above SOVA AI -> switch to perched owl + unfold greeting bubble
           img.src = rootRel + "media-novinky/sova-posed.webp";
 
           var speech = document.createElement("div");
@@ -3591,7 +3618,9 @@ document.addEventListener("DOMContentLoaded", function () {
           });
 
           setTimeout(rollUp, 4200);
-        };
+        }
+
+        requestAnimationFrame(stepFlight);
       }, 650);
     }
   }, 450);
