@@ -18,6 +18,7 @@
 - **Digitální model terénu (DMT):** Podklady pro řešení eroze, odvodnění a plánování terénních úprav.
 - **Kontrola závlah termokamerou:** Odhalování úniků vody, ucpaných trysek a nerovnoměrného zavlažování.
 - **Lesnictví a reporty škod:** Dokumentace a přesné podklady škod po zvěři, kroupách či vodě pro zemědělce, SZIF a pojišťovny.
+- **Praktické workshopy v terénu:** Po domluvě individuální praxe pro 1 osobu nebo malou skupinku max. 4–5 nadšenců či zemědělců (ukázka letu, snímkování i zpracování dat; cena dle domluvy a rozsahu).
 - **Poznámka k LiDARu:** Klasický letecký LiDAR aktuálně neprovozujeme; většinu úloh řešíme přesnou RTK fotogrammetrií v PIX4D.
 
 ## Klíčové stránky a reference

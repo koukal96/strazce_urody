@@ -320,6 +320,16 @@
 <meta name="twitter:image" content="https://strazce-urody.cz/framerusercontent.com/images/0JWreCghGxTLcireXw2eGljNo9Q.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://strazce-urody.cz/#organization", "name": "Strážce úrody – Bc. Jan Koukal", "alternateName": "Strážce úrody", "url": "https://strazce-urody.cz/", "logo": "https://strazce-urody.cz/framerusercontent.com/images/4ryAR9BOYgyjlOgHjKRl1BI0.png", "image": "https://strazce-urody.cz/framerusercontent.com/images/0JWreCghGxTLcireXw2eGljNo9Q.png", "description": "Letecké snímkování dronem, multispektrální monitoring porostů (NDVI, NDRE), variabilní hnojení (VRA), fotogrammetrie, výpočty kubatur, 3D modely staveb a terénu (PIX4D), kontrola závlah termokamerou a reporty škod pro zemědělce, SZIF a pojišťovny.", "telephone": "+420604353393", "email": "info@strazce-urody.cz", "taxID": "21225753", "founder": {"@type": "Person", "name": "Bc. Jan Koukal", "jobTitle": "Specialista na precizní zemědělství, letecké snímkování a 3D fotogrammetrii"}, "address": {"@type": "PostalAddress", "addressLocality": "Loštice", "addressRegion": "Olomoucký kraj", "addressCountry": "CZ"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Olomoucký kraj"}, {"@type": "City", "name": "Loštice"}, {"@type": "City", "name": "Mohelnice"}, {"@type": "City", "name": "Zábřeh"}, {"@type": "City", "name": "Šumperk"}, {"@type": "Country", "name": "Česká republika"}], "sameAs": ["https://koukal96.github.io/strazce_urody/", "https://koukal96.github.io/3D/", "https://olomouc.rozhlas.cz/z-nebe-hlidam-vase-pole-abych-ochranil-vasi-praci-i-vynos-rika-zemedelcum-9660522"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Služby leteckého snímkování a precizního zemědělství", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Multispektrální monitoring polí a porostů (NDVI, NDRE)"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aplikační mapy pro variabilní hnojení (VRA)"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fotogrammetrie, výpočty kubatur a 3D modely v PIX4D (RTK 2–5 cm)"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Digitální model terénu (DMT) a ortofotomapy"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kontrola závlah a objektů termokamerou z dronu"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Podklady a reporty škod pro zemědělce, SZIF a pojišťovny"}}]}}, {"@type": "ContactPage", "name": "Kontakt – Strážce úrody", "url": "https://strazce-urody.cz/kontakt/", "mainEntity": {"@id": "https://strazce-urody.cz/#organization"}}]}</script>
 <!-- v35-seo-end -->
+<!-- v37-pwa-start -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+<meta name="theme-color" content="#004300">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Strážce úrody">
+<!-- v37-pwa-end -->
+<noscript><style>[data-framer-root] [style*="opacity:0"],[data-framer-root] [style*="opacity: 0"]{opacity:1!important;transform:none!important;}</style></noscript>
 </head>
 <body>
 	
@@ -343,10 +353,7 @@
 
 <style id="offline-framer-fix">
   /* 1. Reveal all SSR elements */
-  [data-framer-root] [style*="opacity:0"], [data-framer-root] [style*="opacity: 0"] {
-    opacity: 1 !important;
-    transform: none !important;
-  }
+  /* v38: Framer scroll-reveal elements are revealed progressively via v38-scroll-reveal-engine */
 
   /* 2. Responsive layout without horizontal overflow */
   html {
@@ -2049,7 +2056,7 @@ document.addEventListener('DOMContentLoaded', function () {
     bottom: -5px !important;
     height: 2.5px !important;
     border-radius: 99px !important;
-    background: #7ac100 !important;
+    background: #004300 !important;
   }
   header.framer-v4s4P .framer-whf8m-container a,
   header.framer-v4s4P .framer-9r131v-container a {
@@ -2644,7 +2651,7 @@ document.addEventListener("DOMContentLoaded", function () {
           '<div class="ai-owl-badge">' +
             '<div class="ai-owl-avatar">' + owlSvg + '</div>' +
             '<div>' +
-              '<strong>Strážce úrody AI · Sovička</strong>' +
+              '<strong>Sovík · Strážce úrody AI</strong>' +
               '<span id="v35-ai-status-line">Gemini 3.5 Flash Lite · Drony, Novinky &amp; 3D</span>' +
             '</div>' +
           '</div>' +
@@ -2670,9 +2677,9 @@ document.addEventListener("DOMContentLoaded", function () {
           '<button type="submit" class="ai-chat-go">Poslat</button>' +
         '</form>' +
       '</div>' +
-      '<button type="button" class="ai-chat-bubble" id="ai-chat-bubble" aria-expanded="false" aria-controls="ai-chat-window" aria-label="Otevřít AI Sovičku">' +
-        owlSvg +
-        '<span>SOVA AI</span>' +
+      '<button type="button" class="ai-chat-bubble v38-owl-btn" id="ai-chat-bubble" aria-expanded="false" aria-controls="ai-chat-window" aria-label="Otevřít asistenta Sovíka AI">' +
+        '<span class="v38-btn-inner"><img class="v38-btn-owl-img" src="' + rootRel + 'media-novinky/sova-tlacitko.webp" alt="Sovík AI"></span>' +
+        '<span class="v38-btn-ai-pill">AI</span>' +
       '</button>' +
       '<a class="wa-phone-bubble" href="https://wa.me/420604353393?text=Dobr%C3%BD%20den%2C%20oz%C3%BDv%C3%A1m%20se%20ohledn%C4%9B%20slu%C5%BEeb%20Str%C3%A1%C5%BEce%20%C3%BArody." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp telefon">' +
         waSvg +
@@ -2706,6 +2713,9 @@ document.addEventListener("DOMContentLoaded", function () {
         var stg = document.getElementById("v35-owl-stage");
         if (sp) sp.remove();
         if (stg) stg.remove();
+        var lstg = document.getElementById("v38-land-stage");
+        if (lstg) lstg.remove();
+        openBtn.classList.remove("v38-pre-landing");
         setTimeout(function () { inputEl.focus(); }, 40);
       } else {
         winEl.classList.remove("is-open");
@@ -2948,6 +2958,22 @@ document.addEventListener("DOMContentLoaded", function () {
         };
       }
 
+            // 2b. Practical workshops & 1-on-1 / small group drone training (max 4-5 people, price by agreement)
+      if (hasAny(q, ["workshop", "skolen", "kurz", "naucit", "vyuk", "ukazk.*v.*teren", "den s dron", "nadsec", "nadsenc", "prax", "mentor"])) {
+        state.topic = "Praktický workshop s dronem v terénu";
+        return {
+          text: pickVariant("workshop", [
+            "Húú, určitě! \uD83E\uDD89\uD83D\uDE81 Po domluvě děláme i praktické workshopy přímo v terénu – buď individuálně pro 1 člověka, nebo pro menší skupinku max. 4–5 lidí. Ukážu ti v praxi vše od přípravy letu a snímkování až po zpracování dat. Cena je vždy dle domluvy a rozsahu. Napiš, co tě zajímá nejvíc, nebo to rovnou přilož k formuláři pro Honzu!",
+            "Jasně, pro nadšence i zemědělce děláme po domluvě praktické workshopy (1 na 1 nebo malá skupinka do 4–5 lidí). \uD83E\uDD89\uD83C\uDF3F Všechno si projdeme živě v terénu bez zbytečné teorie, cena dle domluvy a rozsahu."
+          ]),
+          jumps: [
+            { label: "Přiložit k formuláři", action: "attach" },
+            { label: "WhatsApp", target: "https://wa.me/420604353393", wa: true },
+            { label: "Novinky & Rádio", target: "novinky/index.html" }
+          ]
+        };
+      }
+
       // 3. Jokes & owl banter
       if (hasAny(q, ["vtip", "srand", "hlask", "zasmej", "zavtipk", "legrace", "pobav", "dal vtip", "jeste jeden"])) {
         return {
@@ -3010,7 +3036,7 @@ document.addEventListener("DOMContentLoaded", function () {
         state.topic = "Strážce úrody - služby a příběh";
         return {
           text: pickVariant("about", [
-            "Húú, rád povím! \uD83E\uDD89\uD83C\uDF3F Strážce úrody je značka Bc. Jana Koukala (IČO 21225753, Loštice / Mohelnice / Olomoucký kraj), kde propojujeme drony, přesná data a selský rozum. Umíme letecké snímkování (kategorie A2), výpočty kubatur, 3D modely staveb a terénu v PIX4D (ukázky na koukal96.github.io/3D/), vegetační mapy NDVI/NDRE, variabilní hnojení VRA, digitální model terénu DMT, kontrolu závlah termokamerou i reporty škod pro zemědělce, SZIF a pojišťovny. Mrknout můžeš i na záložku Novinky s rozhovorem pro Rádio Olomouc!",
+            "Húú, rád povím! \uD83E\uDD89\uD83C\uDF3F Strážce úrody je značka Bc. Jana Koukala (IČO 21225753, Loštice / Mohelnice / Olomoucký kraj), kde propojujeme drony, přesná data a selský rozum. Umíme letecké snímkování (kategorie A2), výpočty kubatur, 3D modely staveb a terénu v PIX4D (ukázky na koukal96.github.io/3D/), vegetační mapy NDVI/NDRE, variabilní hnojení VRA, digitální model terénu DMT, kontrolu závlah termokamerou i reporty škod pro zemědělce, SZIF a pojišťovny. Pro nadšence a zemědělce děláme po domluvě i praktické workshopy v terénu (1 osoba nebo skupinka max. 4–5 lidí, cena dle domluvy a rozsahu) – a mrknout můžeš i na záložku Novinky s rozhovorem pro Rádio Olomouc!",
             "Júú, to je moje oblíbené téma! \uD83E\uDD89\u2728 Strážce úrody hlídá úrodu, porosty i terén z ptačí perspektivy. Za projektem stojí Bc. Jan Koukal a rád tě navedu dál nebo ti pomohu sepsat podklad pro Honzu."
           ]),
           jumps: [
@@ -3139,7 +3165,7 @@ document.addEventListener("DOMContentLoaded", function () {
       renderPills();
       renderBubble({
         role: "bot",
-        text: "Júú, zdravím! Húú, já jsem Strážce úrody a létám s drony. \uD83E\uDD89\uD83D\uDE81 Jak mohu pomoci? Povídejme si úplně přirozeně – o kubaturách, fotogrammetrii, termovizi, 3D modelech, NDVI/VRA, Novinkách z Českého rozhlasu Olomouc nebo si klidně řekni o soví vtípek!",
+        text: "Ahoj! Já jsem tvůj asistent Sovík \uD83E\uDD89\uD83D\uDE81 Jak ti mohu pomoci? Povídejme si úplně přirozeně – o kubaturách, fotogrammetrii, termovizi, 3D modelech, NDVI/VRA, praktických workshopech v terénu, Novinkách z Rádia Olomouc nebo si klidně řekni o soví vtípek!",
         jumps: [
           { label: "Novinky & Rádio", target: "novinky/index.html" },
           { label: "Ukázky 3D modelů", target: MODELS_3D_URL, is3d: true },
@@ -3278,134 +3304,640 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     // =========================================================
-    // REAL TRANSPARENT OWL FLIGHT (v36 - 100% bulletproof across ALL pages!)
-    // Flies smoothly across the full screen from near the Strážce Úrody logo
-    // directly onto SOVA AI -> "Ahoj, jak ti mohu pomoci?" -> rolls into SOVA AI
+    // SEAMLESS 2-STAGE REAL OWL CHOREOGRAPHY (v38)
+    // 1. Button starts hidden -> 2. Owl flies silently from Strážce Úrody logo
+    // 3. Seamless handoff to branch landing + blink (sova-pristani-vetev.webp)
+    // 4. Circular brand ring blooms around perched owl -> clickable Sovík AI button
+    // 5. Speech bubble: "Ahoj, já jsem tvůj asistent Sovík" -> smoothly rolls in!
     // =========================================================
     if (!winEl.classList.contains("is-open")) {
+      openBtn.classList.add("v38-pre-landing");
+
       setTimeout(function () {
-        if (winEl.classList.contains("is-open")) return;
+        if (winEl.classList.contains("is-open")) {
+          openBtn.classList.remove("v38-pre-landing");
+          return;
+        }
         var oldStage = document.getElementById("v35-owl-stage");
         if (oldStage) oldStage.remove();
+        var oldLand = document.getElementById("v38-land-stage");
+        if (oldLand) oldLand.remove();
         var oldSp = document.getElementById("v35-owl-speech");
         if (oldSp) oldSp.remove();
 
         var logoEl = document.querySelector("header.framer-v4s4P a.framer-usrhoq");
         var logoRect = logoEl ? logoEl.getBoundingClientRect() : { left: 20, bottom: 56 };
-        var initTarget = openBtn.getBoundingClientRect();
-        if (!initTarget || initTarget.width === 0) return;
-
         var isMob = window.innerWidth <= 768;
-        var owlW = isMob ? 128 : 170;
-        var owlH = isMob ? 72 : 96;
 
-        // Start cleanly near the Strážce Úrody logo on the left (never clipped at top)
+        // Preload landing & button images right away so zero frame delay occurs at handoff
+        var preLand = new Image();
+        preLand.src = rootRel + "media-novinky/sova-pristani-vetev.webp";
+        var preBtn = new Image();
+        preBtn.src = rootRel + "media-novinky/sova-tlacitko.webp";
+
+        var flyW = isMob ? 124 : 164;
+        var flyH = isMob ? 70 : 92;
+        var landW = isMob ? 196 : 246;
+        var landH = Math.round(landW * 146 / 260);
+
+        // Compute future button center from the WhatsApp button right below it (always visible!)
+        function getTargetCenter() {
+          var waBtn = wrap.querySelector(".wa-phone-bubble");
+          var bSize = isMob ? 60 : 68;
+          var gap = isMob ? 9 : 12;
+          if (waBtn) {
+            var wr = waBtn.getBoundingClientRect();
+            if (wr && wr.width > 0) {
+              return {
+                cx: wr.left + wr.width / 2,
+                cy: wr.top - gap - bSize / 2
+              };
+            }
+          }
+          var or = openBtn.getBoundingClientRect();
+          return {
+            cx: (or && or.width > 0) ? (or.left + or.width / 2) : (window.innerWidth - 54),
+            cy: (or && or.height > 0) ? (or.top + or.height / 2) : (window.innerHeight - 190)
+          };
+        }
+
+        // Start cleanly near the Strážce Úrody logo on the left
         var startX = Math.max(8, logoRect.left + 4);
         var startY = Math.max(58, logoRect.bottom + 2);
 
-        var stage = document.createElement("div");
-        stage.id = "v35-owl-stage";
-        stage.setAttribute("aria-hidden", "true");
-        stage.style.setProperty("position", "fixed", "important");
-        stage.style.setProperty("left", "0px", "important");
-        stage.style.setProperty("top", "0px", "important");
-        stage.style.setProperty("z-index", "9998", "important");
-        stage.style.setProperty("pointer-events", "none", "important");
-        stage.style.setProperty("transform", "translate3d(" + startX + "px," + startY + "px,0) scale(0.84)", "important");
-        stage.style.setProperty("opacity", "0.01", "important");
+        var flyStage = document.createElement("div");
+        flyStage.id = "v35-owl-stage";
+        flyStage.setAttribute("aria-hidden", "true");
+        flyStage.style.setProperty("position", "fixed", "important");
+        flyStage.style.setProperty("left", "0px", "important");
+        flyStage.style.setProperty("top", "0px", "important");
+        flyStage.style.setProperty("z-index", "9998", "important");
+        flyStage.style.setProperty("pointer-events", "none", "important");
+        flyStage.style.setProperty("transform", "translate3d(" + startX + "px," + startY + "px,0) scale(0.82)", "important");
+        flyStage.style.setProperty("opacity", "0.01", "important");
 
-        var img = document.createElement("img");
-        img.id = "v35-owl-img";
-        img.src = rootRel + "media-novinky/sova-let.webp";
-        img.alt = "";
-        stage.appendChild(img);
-        document.body.appendChild(stage);
+        var flyImg = document.createElement("img");
+        flyImg.id = "v35-owl-img";
+        flyImg.style.width = flyW + "px";
+        flyImg.style.height = flyH + "px";
+        flyImg.src = rootRel + "media-novinky/sova-let.webp";
+        flyImg.alt = "";
+        flyStage.appendChild(flyImg);
+        document.body.appendChild(flyStage);
 
-        var durationMs = isMob ? 4200 : 5400;
+        var flyDuration = isMob ? 2800 : 3500;
         var t0 = null;
 
-        function easeInOutQuad(t) {
-          return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        function easeInOutSine(t) {
+          return -(Math.cos(Math.PI * t) - 1) / 2;
         }
 
         function stepFlight(ts) {
           if (winEl.classList.contains("is-open")) {
-            if (stage.parentNode) stage.remove();
+            if (flyStage.parentNode) flyStage.remove();
+            openBtn.classList.remove("v38-pre-landing");
             return;
           }
           if (t0 === null) t0 = ts;
-          var p = Math.min(1, (ts - t0) / durationMs);
-          var e = easeInOutQuad(p);
+          var p = Math.min(1, (ts - t0) / flyDuration);
+          var e = easeInOutSine(p);
 
-          // Live target rect so even if user resizes/scrolls, owl lands dead-center above SOVA AI
-          var tr = openBtn.getBoundingClientRect();
-          var endX = Math.min(window.innerWidth - owlW + 30, tr.left + tr.width * 0.5 - owlW * 0.40);
-          var endY = Math.max(58, tr.top - owlH * 0.88 + 4);
+          // Target handoff point = exact center of owl in Frame 0 of sova-pristani-vetev.webp (22.6% X, 31% Y)!
+          // While Frame 29 perched owl sits dead-center (50.6% X, 49.5% Y) over the future Sovík AI circle button!
+          var tc = getTargetCenter();
+          var landLeft = Math.min(window.innerWidth - landW + 18, tc.cx - landW * 0.506);
+          var landTop = Math.max(54, tc.cy - landH * 0.495);
 
-          // Smooth gentle swooping arc across the entire viewport
-          var arcLift = Math.sin(p * Math.PI) * (isMob ? -36 : -68);
-          var curX = startX + (endX - startX) * e;
-          var curY = startY + (endY - startY) * e + arcLift;
-          var curScale = 0.82 + 0.22 * Math.sin(p * Math.PI * 0.85) + 0.18 * e * (1 - 0.15);
-          if (curScale > 1.06) curScale = 1.06;
-          if (p > 0.85) curScale = 1.0 + (1.0 - p) * 0.25;
-          var curOpacity = p < 0.12 ? Math.max(0.01, p / 0.12) : 1;
+          var handoffX = landLeft + landW * 0.226 - flyW * 0.48;
+          var handoffY = landTop + landH * 0.310 - flyH * 0.48;
 
-          stage.style.setProperty(
+          var arcLift = Math.sin(p * Math.PI) * (isMob ? -26 : -54);
+          var curX = startX + (handoffX - startX) * e;
+          var curY = startY + (handoffY - startY) * e + arcLift;
+          var curScale = 0.80 + 0.20 * e;
+          var curOpacity = p < 0.14 ? Math.max(0.01, p / 0.14) : 1;
+
+          flyStage.style.setProperty(
             "transform",
             "translate3d(" + curX.toFixed(1) + "px," + curY.toFixed(1) + "px,0) scale(" + curScale.toFixed(3) + ")",
             "important"
           );
-          stage.style.setProperty("opacity", curOpacity.toFixed(3), "important");
+          flyStage.style.setProperty("opacity", curOpacity.toFixed(3), "important");
 
           if (p < 1) {
             requestAnimationFrame(stepFlight);
             return;
           }
 
-          // Landed directly above SOVA AI -> switch to perched owl + unfold greeting bubble
-          img.src = rootRel + "media-novinky/sova-posed.webp";
+          // STAGE 2: Seamless crossfade into branch landing + wing fold + blink!
+          var landStage = document.createElement("div");
+          landStage.id = "v38-land-stage";
+          landStage.setAttribute("aria-hidden", "true");
+          landStage.style.width = landW + "px";
+          landStage.style.height = landH + "px";
+          landStage.style.transform = "translate3d(" + landLeft.toFixed(1) + "px," + landTop.toFixed(1) + "px,0)";
+          landStage.style.opacity = "0";
 
-          var speech = document.createElement("div");
-          speech.id = "v35-owl-speech";
-          speech.textContent = "Ahoj, jak ti mohu pomoci?";
-          var liveRect = openBtn.getBoundingClientRect();
-          speech.style.right = Math.round(window.innerWidth - liveRect.left + 12) + "px";
-          speech.style.bottom = Math.round(window.innerHeight - liveRect.top + 6) + "px";
-          document.body.appendChild(speech);
+          var landImg = document.createElement("img");
+          landImg.id = "v38-land-img";
+          // Fresh query param guarantees 1-shot WebP always starts cleanly from Frame 0
+          landImg.src = rootRel + "media-novinky/sova-pristani-vetev.webp?play=" + Date.now();
+          landImg.alt = "";
+          landStage.appendChild(landImg);
+          document.body.appendChild(landStage);
 
           requestAnimationFrame(function () {
-            speech.classList.add("is-visible");
+            landStage.style.opacity = "1";
+            flyStage.style.transition = "opacity 0.20s ease";
+            flyStage.style.setProperty("opacity", "0", "important");
           });
+          setTimeout(function () {
+            if (flyStage.parentNode) flyStage.remove();
+          }, 240);
 
-          var cleaned = false;
-          function rollUp() {
-            if (cleaned) return;
-            cleaned = true;
-            speech.classList.remove("is-visible");
-            speech.classList.add("is-rolling");
+          // STAGE 3: Right after owl lands on branch and finishes blinking (~2500ms), bloom the circular Sovík AI button around it!
+          setTimeout(function () {
+            openBtn.classList.remove("v38-pre-landing");
+            openBtn.classList.add("v38-just-formed");
+
+            // Smoothly shrink & dissolve the wider landing overlay right into the newly formed circle button
+            landStage.style.opacity = "0";
+            landStage.style.transform = "translate3d(" + landLeft.toFixed(1) + "px," + landTop.toFixed(1) + "px,0) scale(0.62)";
             setTimeout(function () {
-              img.classList.add("is-rolling");
-            }, 140);
+              if (landStage.parentNode) landStage.remove();
+            }, 380);
             setTimeout(function () {
-              if (speech.parentNode) speech.remove();
-              if (stage.parentNode) stage.remove();
-            }, 780);
-          }
+              openBtn.classList.remove("v38-just-formed");
+            }, 1050);
 
-          speech.addEventListener("click", function () {
-            rollUp();
-            setOpen(true);
-          });
+            if (winEl.classList.contains("is-open")) return;
 
-          setTimeout(rollUp, 4200);
+            // STAGE 4: Unfold friendly speech bubble next to the newly formed Sovík AI button
+            setTimeout(function () {
+              if (winEl.classList.contains("is-open")) return;
+              var speech = document.createElement("div");
+              speech.id = "v35-owl-speech";
+              speech.textContent = "Ahoj, já jsem tvůj asistent Sovík \uD83E\uDD89";
+              var liveRect = openBtn.getBoundingClientRect();
+              speech.style.right = Math.round(window.innerWidth - liveRect.left + 12) + "px";
+              speech.style.bottom = Math.round(window.innerHeight - liveRect.top - liveRect.height * 0.62) + "px";
+              document.body.appendChild(speech);
+
+              requestAnimationFrame(function () {
+                speech.classList.add("is-visible");
+              });
+
+              var cleaned = false;
+              function rollUpSpeech() {
+                if (cleaned) return;
+                cleaned = true;
+                speech.classList.remove("is-visible");
+                speech.classList.add("is-rolling");
+                setTimeout(function () {
+                  if (speech.parentNode) speech.remove();
+                }, 460);
+              }
+
+              speech.addEventListener("click", function () {
+                rollUpSpeech();
+                setOpen(true);
+              });
+
+              setTimeout(rollUpSpeech, 4800);
+            }, 260);
+          }, 2520);
         }
 
         requestAnimationFrame(stepFlight);
-      }, 650);
+      }, 380);
     }
   }, 450);
 });
+</script>
+
+<style id="v37-pwa-style">
+  /* Brand-consistent active underline on Novinky (strictly #004300) */
+  header.framer-v4s4P .v35-nav-novinky[data-v35-active="true"] p::after {
+    background: #004300 !important;
+  }
+
+  /* Compact PWA install button inside SOVA AI toolbar */
+  .ai-toolbar {
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+  .ai-tool-btn.is-app {
+    background: #eaee56 !important;
+    color: #004300 !important;
+    border: 1px solid #004300 !important;
+    font-weight: 700 !important;
+  }
+  .ai-tool-btn.is-app:hover {
+    background: #004300 !important;
+    color: #eaee56 !important;
+  }
+  .ai-pwa-card {
+    margin-top: 8px;
+    background: #004300;
+    color: #ffffff;
+    border: 1.5px solid #eaee56;
+    border-radius: 14px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .ai-pwa-card strong {
+    color: #eaee56;
+  }
+</style>
+
+<script id="v37-pwa-chatbot-installer">
+(function () {
+  var isSub = /\/(o-mne|kontakt|novinky|obchodni-podminky|ochrana-osobnich-udaju|cookies)\//.test(window.location.pathname) || /\/(o-mne|kontakt|novinky|obchodni-podminky|ochrana-osobnich-udaju|cookies)\//.test(window.location.href);
+  var rel = isSub ? "../" : "";
+  var deferredPrompt = null;
+
+  // Register lightweight Service Worker so Android/Chrome/Edge show native 1-click install dialog
+  if ("serviceWorker" in navigator && /^https?:/.test(window.location.protocol)) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register(rel + "sw.js").catch(function () {});
+    });
+  }
+
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+  });
+
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  }
+
+  function isIOS() {
+    var ua = window.navigator.userAgent || "";
+    return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+
+  function appendPwaBubble(bodyEl, htmlText) {
+    if (!bodyEl) return;
+    var div = document.createElement("div");
+    div.className = "ai-bubble-msg bot";
+    div.innerHTML = htmlText;
+    bodyEl.appendChild(div);
+    bodyEl.scrollTop = bodyEl.scrollHeight;
+  }
+
+  async function triggerInstallApp(bodyEl) {
+    if (isStandalone()) {
+      appendPwaBubble(
+        bodyEl,
+        "Strážce úrody už máš uloženého na ploše jako aplikaci s naším logem! \uD83E\uDD89\u2705"
+      );
+      return;
+    }
+
+    if (deferredPrompt) {
+      try {
+        deferredPrompt.prompt();
+        var choice = await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        if (choice && choice.outcome === "accepted") {
+          appendPwaBubble(
+            bodyEl,
+            "Paráda! \uD83E\uDD89\u2705 Ikona <strong>Strážce úrody</strong> se právě ukládá na tvoji plochu. Kdykoliv na ni klepneš, otevře se web rovnou na celou obrazovku."
+          );
+        } else {
+          appendPwaBubble(
+            bodyEl,
+            "Nevadí – tlačítko <strong>Na plochu</strong> tady zůstává, kdykoliv si to rozmyslíš. \uD83E\uDD89"
+          );
+        }
+        return;
+      } catch (err) {}
+    }
+
+    if (isIOS()) {
+      appendPwaBubble(
+        bodyEl,
+        "Na iPhonu / iPadu si ikonu <strong>Strážce úrody</strong> přidáš na plochu za 3 sekundy: \uD83E\uDD89\uD83D\uDCF1" +
+        '<div class="ai-pwa-card">' +
+          '1. Klepni dole v Safari na ikonu <strong>Sdílet</strong> (čtvereček se šipkou nahoru).<br>' +
+          '2. Sjeď níž a klepni na <strong>Přidat na plochu</strong>.<br>' +
+          '3. Potvrď vpravo nahoře <strong>Přidat</strong> – na ploše se objeví logo Strážce úrody!' +
+        '</div>'
+      );
+      return;
+    }
+
+    // Android Firefox / Samsung / Desktop Safari / Chrome where native prompt isn't active yet
+    appendPwaBubble(
+      bodyEl,
+      "Přidej si <strong>Strážce úrody</strong> jako rychlou ikonu s naším logem přímo na plochu: \uD83E\uDD89\uD83D\uDCF2" +
+      '<div class="ai-pwa-card">' +
+        '• <strong>Android (Chrome / Edge):</strong> klepni vpravo nahoře na <strong>⋮</strong> → <strong>Přidat na plochu / Nainstalovat aplikaci</strong>.<br>' +
+        '• <strong>Počítač (Chrome / Edge):</strong> klikni na ikonu instalace v pravé části adresního řádku (nebo <strong>⋮ → Uložit a sdílet → Nainstalovat stránku jako aplikaci</strong>).' +
+      '</div>'
+    );
+  }
+
+  window.__strazceTriggerAppInstall = triggerInstallApp;
+
+  document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function () {
+      var toolbar = document.querySelector("#ai-chat-window .ai-toolbar");
+      var bodyEl = document.getElementById("ai-chat-body");
+      var barForm = document.getElementById("ai-chat-bar");
+      var inputEl = document.getElementById("ai-chat-field");
+      if (!toolbar || !bodyEl) return;
+
+      if (!document.getElementById("ai-install-app-btn")) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "ai-tool-btn is-app";
+        btn.id = "ai-install-app-btn";
+        btn.textContent = "Na plochu";
+        btn.title = "Uložit Strážce úrody na plochu s naším logem";
+        btn.addEventListener("click", function () {
+          triggerInstallApp(bodyEl);
+        });
+        toolbar.appendChild(btn);
+      }
+
+      // Also intercept user typing "stáhnout aplikaci / na plochu / ikona / appka" in chat so SOVA AI triggers installer directly!
+      if (barForm && inputEl) {
+        barForm.addEventListener("submit", function (e) {
+          var raw = (inputEl.value || "").trim();
+          var q = raw.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+          if (/(stahnout aplikac|stahni aplikac|na plochu|ulozt.*ploch|uloz.*ploch|pridat.*ploch|appk|aplikac|zkratk|ikon.*na.*ploch)/.test(q)) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            inputEl.value = "";
+            var uDiv = document.createElement("div");
+            uDiv.className = "ai-bubble-msg user";
+            uDiv.textContent = raw;
+            bodyEl.appendChild(uDiv);
+            bodyEl.scrollTop = bodyEl.scrollHeight;
+            triggerInstallApp(bodyEl);
+          }
+        }, true);
+      }
+    }, 650);
+  });
+})();
+</script>
+
+
+<style id="v38-scroll-reveal-style">
+  /* Smooth, non-intrusive scroll reveal matching original Framer pacing */
+  .v38-sr-pending {
+    opacity: 0 !important;
+    transition: opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1), transform 0.82s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    will-change: opacity, transform;
+  }
+  .v38-sr-pending.v38-sr-from-up {
+    transform: translate3d(0, 46px, 0) !important;
+  }
+  .v38-sr-pending.v38-sr-from-left {
+    transform: translate3d(-48px, 0, 0) !important;
+  }
+  .v38-sr-pending.v38-sr-from-right {
+    transform: translate3d(48px, 0, 0) !important;
+  }
+  .v38-sr-revealed {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1), transform 0.82s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+  @media (max-width: 900px) {
+    /* On phones/tablets slide cleanly from bottom so nothing ever triggers horizontal overflow */
+    .v38-sr-pending.v38-sr-from-left,
+    .v38-sr-pending.v38-sr-from-right {
+      transform: translate3d(0, 34px, 0) !important;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .v38-sr-pending,
+    .v38-sr-revealed {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+
+
+<style id="v38-real-owl-button-style">
+  /* Real perched blinking owl inside the circular AI button + crisp tiny "AI" pill */
+  #ai-chat-bubble.v38-owl-btn {
+    width: 68px !important;
+    height: 68px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    position: relative !important;
+    overflow: visible !important;
+    background: radial-gradient(circle at 50% 42%, #0e630e 0%, #004300 78%) !important;
+    border: 2.5px solid #eaee56 !important;
+    box-shadow: 0 10px 26px rgba(0, 67, 0, 0.36) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, box-shadow 0.25s ease !important;
+  }
+  #ai-chat-bubble.v38-owl-btn:hover {
+    transform: translateY(-2px) scale(1.05) !important;
+    box-shadow: 0 14px 32px rgba(0, 67, 0, 0.48) !important;
+  }
+  #ai-chat-bubble.v38-owl-btn .v38-btn-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #ai-chat-bubble.v38-owl-btn .v38-btn-owl-img {
+    width: 108% !important;
+    height: 108% !important;
+    object-fit: cover !important;
+    display: block !important;
+    pointer-events: none !important;
+  }
+  #ai-chat-bubble.v38-owl-btn .v38-btn-ai-pill {
+    position: absolute !important;
+    bottom: -6px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background: #eaee56 !important;
+    color: #004300 !important;
+    border: 1.5px solid #004300 !important;
+    border-radius: 999px !important;
+    padding: 1px 7px !important;
+    font-family: "DM Sans", sans-serif !important;
+    font-size: 9.5px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.06em !important;
+    white-space: nowrap !important;
+    box-shadow: 0 3px 8px rgba(0, 40, 0, 0.28) !important;
+    pointer-events: none !important;
+  }
+
+  /* Hidden pre-landing state (nothing there until the owl lands & blinks!) */
+  #ai-chat-bubble.v38-owl-btn.v38-pre-landing {
+    opacity: 0 !important;
+    transform: scale(0.18) !important;
+    pointer-events: none !important;
+  }
+
+  /* Bloom animation right as the circle forms around the perched owl */
+  @keyframes v38RingBloom {
+    0% {
+      transform: scale(0.72);
+      opacity: 0.9;
+    }
+    100% {
+      transform: scale(1.42);
+      opacity: 0;
+    }
+  }
+  #ai-chat-bubble.v38-owl-btn.v38-just-formed::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    border: 3px solid #eaee56;
+    pointer-events: none;
+    animation: v38RingBloom 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  /* Landing overlay stage (transparent branch + owl landing + blink) */
+  #v38-land-stage {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 9998;
+    pointer-events: none;
+    user-select: none;
+    transition: opacity 0.24s ease, transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+  #v38-land-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.24));
+  }
+
+  @media (max-width: 900px) {
+    #ai-chat-bubble.v38-owl-btn {
+      width: 60px !important;
+      height: 60px !important;
+    }
+    #ai-chat-bubble.v38-owl-btn .v38-btn-ai-pill {
+      font-size: 8.5px !important;
+      padding: 1px 6px !important;
+      bottom: -5px !important;
+    }
+  }
+</style>
+
+
+<script id="v38-scroll-reveal-engine">
+(function () {
+  function initScrollReveal() {
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var candidates = [];
+
+    // 1. Original Framer scroll-animated sections (identified by will-change:transform + opacity:0)
+    document.querySelectorAll('[data-framer-root] [style*="will-change:transform"]').forEach(function (el) {
+      var st = el.getAttribute("style") || "";
+      if (/opacity\s*:\s*0(?:\s*;|$)/.test(st)) {
+        candidates.push({ el: el, origStyle: st });
+      }
+    });
+
+    // 2. Novinky page cards & sections (gentle staggered reveal)
+    document.querySelectorAll(".nv-kpi-card, .nv-card, .nv-step-card, .nv-photo-item, .nv-cta").forEach(function (el) {
+      candidates.push({ el: el, origStyle: "translateY(40px)" });
+    });
+
+    if (!candidates.length) return;
+
+    function revealEl(el) {
+      el.classList.remove("v38-sr-pending", "v38-sr-from-up", "v38-sr-from-left", "v38-sr-from-right");
+      el.classList.add("v38-sr-revealed");
+    }
+
+    if (reduced || typeof IntersectionObserver === "undefined") {
+      candidates.forEach(function (item) { revealEl(item.el); });
+      return;
+    }
+
+    var vh = window.innerHeight || 800;
+    var toObserve = [];
+
+    candidates.forEach(function (item) {
+      var el = item.el;
+      var st = item.origStyle;
+      var rect = el.getBoundingClientRect();
+
+      // Anything already above or well inside initial viewport reveals right away
+      if (rect.top < vh * 0.90) {
+        revealEl(el);
+        return;
+      }
+
+      el.classList.add("v38-sr-pending");
+      if (st.indexOf("translateX(-") !== -1) el.classList.add("v38-sr-from-left");
+      else if (st.indexOf("translateX(") !== -1) el.classList.add("v38-sr-from-right");
+      else el.classList.add("v38-sr-from-up");
+      toObserve.push(el);
+    });
+
+    if (!toObserve.length) return;
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting || entry.boundingClientRect.top < (window.innerHeight || 800) * 0.92) {
+          revealEl(entry.target);
+          io.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.08,
+      rootMargin: "0px 0px -6% 0px"
+    });
+
+    toObserve.forEach(function (el) { io.observe(el); });
+
+    // Safety sweep on fast scroll so nothing scrolled past can ever stay hidden
+    window.addEventListener("scroll", function () {
+      var curH = window.innerHeight || 800;
+      for (var i = toObserve.length - 1; i >= 0; i--) {
+        var el = toObserve[i];
+        if (!el.classList.contains("v38-sr-pending")) {
+          toObserve.splice(i, 1);
+          continue;
+        }
+        var r = el.getBoundingClientRect();
+        if (r.top < curH * 0.92) {
+          revealEl(el);
+          io.unobserve(el);
+          toObserve.splice(i, 1);
+        }
+      }
+    }, { passive: true });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initScrollReveal);
+  } else {
+    initScrollReveal();
+  }
+})();
 </script>
 
 </body></html>

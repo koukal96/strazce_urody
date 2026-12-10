@@ -371,6 +371,16 @@
 <meta name="twitter:image" content="https://strazce-urody.cz/framerusercontent.com/images/0JWreCghGxTLcireXw2eGljNo9Q.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://strazce-urody.cz/#organization", "name": "Strážce úrody – Bc. Jan Koukal", "alternateName": "Strážce úrody", "url": "https://strazce-urody.cz/", "logo": "https://strazce-urody.cz/framerusercontent.com/images/4ryAR9BOYgyjlOgHjKRl1BI0.png", "image": "https://strazce-urody.cz/framerusercontent.com/images/0JWreCghGxTLcireXw2eGljNo9Q.png", "description": "Letecké snímkování dronem, multispektrální monitoring porostů (NDVI, NDRE), variabilní hnojení (VRA), fotogrammetrie, výpočty kubatur, 3D modely staveb a terénu (PIX4D), kontrola závlah termokamerou a reporty škod pro zemědělce, SZIF a pojišťovny.", "telephone": "+420604353393", "email": "info@strazce-urody.cz", "taxID": "21225753", "founder": {"@type": "Person", "name": "Bc. Jan Koukal", "jobTitle": "Specialista na precizní zemědělství, letecké snímkování a 3D fotogrammetrii"}, "address": {"@type": "PostalAddress", "addressLocality": "Loštice", "addressRegion": "Olomoucký kraj", "addressCountry": "CZ"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Olomoucký kraj"}, {"@type": "City", "name": "Loštice"}, {"@type": "City", "name": "Mohelnice"}, {"@type": "City", "name": "Zábřeh"}, {"@type": "City", "name": "Šumperk"}, {"@type": "Country", "name": "Česká republika"}], "sameAs": ["https://koukal96.github.io/strazce_urody/", "https://koukal96.github.io/3D/", "https://olomouc.rozhlas.cz/z-nebe-hlidam-vase-pole-abych-ochranil-vasi-praci-i-vynos-rika-zemedelcum-9660522"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Služby leteckého snímkování a precizního zemědělství", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Multispektrální monitoring polí a porostů (NDVI, NDRE)"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aplikační mapy pro variabilní hnojení (VRA)"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fotogrammetrie, výpočty kubatur a 3D modely v PIX4D (RTK 2–5 cm)"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Digitální model terénu (DMT) a ortofotomapy"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kontrola závlah a objektů termokamerou z dronu"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Podklady a reporty škod pro zemědělce, SZIF a pojišťovny"}}]}}, {"@type": "CollectionPage", "name": "Novinky a média – Strážce úrody", "url": "https://strazce-urody.cz/novinky/", "about": {"@id": "https://strazce-urody.cz/#organization"}}, {"@type": "NewsArticle", "headline": "Z nebe hlídám vaše pole, abych ochránil vaši práci i výnos – Strážce úrody v Českém rozhlase Olomouc", "datePublished": "2026-12-02", "dateModified": "2026-12-09", "author": {"@type": "Person", "name": "Bc. Jan Koukal"}, "publisher": {"@id": "https://strazce-urody.cz/#organization"}, "mainEntityOfPage": "https://strazce-urody.cz/novinky/", "sameAs": "https://olomouc.rozhlas.cz/z-nebe-hlidam-vase-pole-abych-ochranil-vasi-praci-i-vynos-rika-zemedelcum-9660522", "image": "https://strazce-urody.cz/media-novinky/dron-nad-polem-1.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Úvod", "item": "https://strazce-urody.cz/"}, {"@type": "ListItem", "position": 2, "name": "Novinky", "item": "https://strazce-urody.cz/novinky/"}]}]}</script>
 <!-- v35-seo-end -->
+<!-- v37-pwa-start -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+<meta name="theme-color" content="#004300">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Strážce úrody">
+<!-- v37-pwa-end -->
+<noscript><style>[data-framer-root] [style*="opacity:0"],[data-framer-root] [style*="opacity: 0"]{opacity:1!important;transform:none!important;}</style></noscript>
 </head>
 <body class="v35-novinky-body">
 <style id="v11-clean-final">
@@ -1444,41 +1454,204 @@
     font-size: 12.5px;
   }
 </style>
+<style id="offline-framer-fix">
+  /* 1. Reveal all SSR elements */
+  /* v38: Framer scroll-reveal elements are revealed progressively via v38-scroll-reveal-engine */
+
+  /* 2. Responsive layout without horizontal overflow */
+  html {
+    font-size: 100% !important;
+    scroll-behavior: smooth;
+  }
+  body {
+    overflow-x: hidden;
+    margin: 0;
+  }
+  [data-framer-root] {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+  }
+
+  /* 3. Top header: transparent at top, hidden on scroll down, milky translucent on scroll up */
+  .framer-16u99dw-container,
+  .framer-10qcm5f-container,
+  .framer-1d1f5cp-container {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 200 !important;
+    transform: none !important;
+    transition: transform 0.28s ease, opacity 0.28s ease, background-color 0.28s ease, backdrop-filter 0.28s ease !important;
+  }
+  header.framer-v4s4P {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: 13px 100px !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    transition: background-color 0.28s ease, backdrop-filter 0.28s ease, box-shadow 0.28s ease !important;
+  }
+  .site-hdr-top.is-scrolled-up header.framer-v4s4P {
+    background-color: rgba(255, 255, 255, 0.72) !important;
+    backdrop-filter: blur(14px) saturate(130%) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(130%) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
+  }
+  .site-hdr-top.is-hidden-down {
+    transform: translateY(-100%) !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  @media (max-width: 1200px) {
+    header.framer-v4s4P {
+      padding: 13px 20px !important;
+    }
+  }
+
+  /* 4. Footer: ensure PIX4D partner, legal links, and IG + FB icons are always visible & aligned */
+  .framer-glbvvm-container,
+  .framer-1xz2jvv-container,
+  .framer-1ntkudx-container {
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+  }
+  footer.framer-wGQXI,
+  footer.framer-qL3NY {
+    width: 100% !important;
+    max-width: 1440px !important;
+    height: auto !important;
+    min-height: 76px !important;
+    margin: 0 auto !important;
+    padding: 20px 100px !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 24px !important;
+    overflow: visible !important;
+  }
+  footer.framer-wGQXI > div,
+  footer.framer-qL3NY > div {
+    position: relative !important;
+    flex-shrink: 0 !important;
+  }
+  footer.framer-wGQXI .framer-1n1r9uj,
+  footer.framer-qL3NY .framer-e150ih {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+  }
+  footer.framer-wGQXI .framer-10zggdv,
+  footer.framer-wGQXI .framer-be583z,
+  footer.framer-qL3NY .framer-1prrtr9,
+  footer.framer-qL3NY .framer-b8szu {
+    display: inline-block !important;
+    width: 36px !important;
+    height: 36px !important;
+    flex-shrink: 0 !important;
+    position: relative !important;
+  }
+  @media (max-width: 1200px) {
+    footer.framer-wGQXI,
+    footer.framer-qL3NY {
+      padding: 24px 20px !important;
+    }
+  }
+
+  /* 5. Before/After comparison sliders (DMT, NDVI, VRA): two full overlapping photos */
+  .css-1j3np94 {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: hidden !important;
+    border-radius: 35px !important;
+    user-select: none !important;
+  }
+  .css-1j3np94 > img.css-rs75p9 {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+    z-index: 1 !important;
+  }
+  .css-1j3np94 > .css-wt6yvf {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 2 !important;
+    overflow: hidden !important;
+  }
+  .css-1j3np94 > .css-wt6yvf > img.css-rs75p9 {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
+  .css-or5vhe {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    opacity: 0 !important;
+    cursor: ew-resize !important;
+    z-index: 20 !important;
+    margin: 0 !important;
+    pointer-events: auto !important;
+  }
+  .css-36j1un {
+    position: absolute !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    width: 2px !important;
+    background: rgba(255, 255, 255, 0.85) !important;
+    pointer-events: none !important;
+    z-index: 10 !important;
+  }
+  .css-36j1un .framer-jp11fy {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  /* 6. Services carousel smooth scrolling */
+  ul.framer--carousel {
+    scroll-behavior: smooth !important;
+  }
+  .framer--carousel-controls button {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+  }
+</style>
 <style id="v35-novinky-hightech-style">
   body.v35-novinky-body {
     margin: 0;
     padding: 0;
     background: #ffffff;
     font-family: "DM Sans", sans-serif;
-    color: #0b240b;
+    color: #121212;
     -webkit-font-smoothing: antialiased;
   }
 
-  .v35-hdr-wrap {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 60;
-    background: rgba(255, 255, 255, 0.88);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(0, 67, 0, 0.08);
-  }
-  .v35-hdr-wrap header.framer-v4s4P {
-    background: transparent !important;
-    max-width: 1440px;
-    margin: 0 auto;
-    padding: 14px 36px !important;
-    min-height: 70px !important;
-  }
-  .v35-hdr-wrap header.framer-v4s4P a.framer-usrhoq {
+  /* Match exact logo box dimensions from index.html inside native header */
+  body.v35-novinky-body header.framer-v4s4P a.framer-usrhoq {
     width: 158px !important;
-    height: 42px !important;
+    height: 44px !important;
     position: relative !important;
     display: block !important;
+    flex-shrink: 0 !important;
   }
-  .v35-hdr-wrap header.framer-v4s4P .framer-1yvp66j {
+  body.v35-novinky-body header.framer-v4s4P .framer-1yvp66j {
     position: relative !important;
     width: 100% !important;
     height: 100% !important;
@@ -1487,20 +1660,19 @@
   .nv-main {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 108px 20px 64px 20px;
+    padding: 112px 20px 64px 20px;
     box-sizing: border-box;
   }
 
-  /* Hero section */
+  /* Pure Brand Hero: #004300 forest green + #eaee56 brand yellow + #ffffff */
   .nv-hero {
     position: relative;
     overflow: hidden;
-    background: radial-gradient(circle at 86% 18%, rgba(122, 193, 0, 0.34), transparent 44%),
-                linear-gradient(135deg, #003800 0%, #004d00 56%, #0c630c 100%);
+    background: #004300;
     color: #ffffff;
     border-radius: 36px;
     padding: 48px 44px;
-    box-shadow: 0 24px 56px rgba(0, 56, 0, 0.16);
+    box-shadow: 0 20px 48px rgba(0, 67, 0, 0.14);
     margin-bottom: 28px;
   }
   .nv-badge {
@@ -1508,7 +1680,7 @@
     align-items: center;
     gap: 8px;
     background: #eaee56;
-    color: #003d00;
+    color: #004300;
     font-family: "DM Sans", sans-serif;
     font-weight: 700;
     font-size: 12px;
@@ -1534,6 +1706,9 @@
     color: #ffffff;
     max-width: 860px;
   }
+  .nv-hero h1 span {
+    color: #eaee56;
+  }
   .nv-hero-lead {
     margin: 0 0 28px 0;
     font-size: 16.5px;
@@ -1551,7 +1726,7 @@
     align-items: center;
     gap: 9px;
     background: #eaee56;
-    color: #003d00;
+    color: #004300;
     font-family: "DM Sans", sans-serif;
     font-weight: 700;
     font-size: 14.5px;
@@ -1570,9 +1745,9 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.10);
     color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.32);
     font-family: "DM Sans", sans-serif;
     font-weight: 600;
     font-size: 14.5px;
@@ -1583,7 +1758,7 @@
     transition: background 0.18s ease, transform 0.18s ease;
   }
   .nv-btn-ghost:hover {
-    background: rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.20);
     transform: translateY(-2px);
   }
   .nv-btn-dark {
@@ -1596,18 +1771,18 @@
     font-family: "DM Sans", sans-serif;
     font-weight: 600;
     font-size: 14px;
-    padding: 12px 20px;
+    padding: 12px 22px;
     border-radius: 999px;
     text-decoration: none;
     cursor: pointer;
-    transition: transform 0.18s ease, background 0.18s ease;
+    transition: transform 0.18s ease, opacity 0.18s ease;
   }
   .nv-btn-dark:hover {
-    background: #095d09;
+    opacity: 0.92;
     transform: translateY(-1px);
   }
 
-  /* KPI Trust Strip */
+  /* KPI Trust Strip in pure brand palette */
   .nv-kpi-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -1615,22 +1790,23 @@
     margin-bottom: 34px;
   }
   .nv-kpi-card {
-    background: #f6faf2;
-    border: 1px solid rgba(0, 67, 0, 0.1);
-    border-radius: 22px;
-    padding: 20px 22px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.10);
+    border-radius: 24px;
+    padding: 22px 22px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
   }
   .nv-kpi-val {
-    font-size: 21px;
+    font-size: 20px;
     font-weight: 700;
     color: #004300;
     letter-spacing: -0.02em;
-    margin-bottom: 4px;
+    margin-bottom: 6px;
   }
   .nv-kpi-lbl {
-    font-size: 13px;
-    line-height: 1.45;
-    color: #3d563d;
+    font-size: 13.5px;
+    line-height: 1.48;
+    color: #737373;
   }
 
   /* 2-Col Feature Grid: Video + Radio */
@@ -1638,14 +1814,14 @@
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
     gap: 24px;
-    margin-bottom: 34px;
+    margin-bottom: 36px;
   }
   .nv-card {
     background: #ffffff;
-    border: 1px solid rgba(0, 67, 0, 0.11);
+    border: 1px solid rgba(0, 0, 0, 0.10);
     border-radius: 30px;
     padding: 28px;
-    box-shadow: 0 12px 34px rgba(0, 67, 0, 0.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -1653,9 +1829,8 @@
   .nv-tag {
     display: inline-block;
     align-self: flex-start;
-    background: #eef7df;
+    background: #eaee56;
     color: #004300;
-    border: 1px solid rgba(122, 193, 0, 0.45);
     font-size: 11.5px;
     font-weight: 700;
     letter-spacing: 0.04em;
@@ -1670,20 +1845,20 @@
     font-weight: 700;
     letter-spacing: -0.02em;
     line-height: 1.22;
-    color: #003b00;
+    color: #121212;
   }
   .nv-card p {
     margin: 0 0 18px 0;
     font-size: 15px;
     line-height: 1.6;
-    color: #314931;
+    color: #737373;
   }
   .nv-video-frame {
     position: relative;
-    border-radius: 22px;
+    border-radius: 24px;
     overflow: hidden;
-    background: #002400;
-    box-shadow: 0 10px 26px rgba(0, 45, 0, 0.14);
+    background: #004300;
+    box-shadow: 0 10px 26px rgba(0, 67, 0, 0.12);
   }
   .nv-video-frame video {
     width: 100%;
@@ -1692,15 +1867,15 @@
     object-fit: cover;
   }
   .nv-quote {
-    background: #f5f9ef;
-    border-left: 4px solid #7ac100;
-    border-radius: 0 16px 16px 0;
+    background: #004300;
+    border-left: 5px solid #eaee56;
+    border-radius: 16px;
     padding: 16px 18px;
     margin: 4px 0 20px 0;
     font-size: 15px;
     font-weight: 600;
     line-height: 1.5;
-    color: #004300;
+    color: #ffffff;
   }
   .nv-bullet-list {
     list-style: none;
@@ -1715,7 +1890,7 @@
     gap: 10px;
     font-size: 14.5px;
     line-height: 1.5;
-    color: #274027;
+    color: #121212;
   }
   .nv-check {
     flex: none;
@@ -1741,12 +1916,12 @@
     font-size: clamp(24px, 3.4vw, 34px);
     font-weight: 700;
     letter-spacing: -0.025em;
-    color: #003b00;
+    color: #121212;
   }
   .nv-section-head p {
     margin: 0;
     font-size: 15.5px;
-    color: #465d46;
+    color: #737373;
     max-width: 720px;
     line-height: 1.55;
   }
@@ -1757,10 +1932,10 @@
     margin-bottom: 44px;
   }
   .nv-step-card {
-    background: #f8fbf5;
-    border: 1px solid rgba(0, 67, 0, 0.11);
-    border-radius: 26px;
-    padding: 26px 24px;
+    background: #004300;
+    color: #ffffff;
+    border-radius: 28px;
+    padding: 28px 24px;
     position: relative;
   }
   .nv-step-num {
@@ -1770,8 +1945,8 @@
     width: 38px;
     height: 38px;
     border-radius: 12px;
-    background: #004300;
-    color: #eaee56;
+    background: #eaee56;
+    color: #004300;
     font-weight: 700;
     font-size: 15px;
     margin-bottom: 14px;
@@ -1780,14 +1955,14 @@
     margin: 0 0 8px 0;
     font-size: 19px;
     font-weight: 700;
-    color: #003b00;
+    color: #eaee56;
     letter-spacing: -0.015em;
   }
   .nv-step-card p {
     margin: 0;
     font-size: 14.5px;
     line-height: 1.55;
-    color: #364e36;
+    color: rgba(255, 255, 255, 0.90);
   }
 
   /* Photo Gallery + Lightbox */
@@ -1801,18 +1976,18 @@
   }
   .nv-photo-item {
     position: relative;
-    border-radius: 24px;
+    border-radius: 26px;
     overflow: hidden;
-    background: #0a200a;
-    border: 1px solid rgba(0, 67, 0, 0.12);
+    background: #004300;
+    border: 1px solid rgba(0, 0, 0, 0.08);
     cursor: zoom-in;
     aspect-ratio: 4 / 3;
-    box-shadow: 0 10px 26px rgba(0, 50, 0, 0.08);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
     transition: transform 0.22s ease, box-shadow 0.22s ease;
   }
   .nv-photo-item:hover {
     transform: translateY(-4px);
-    box-shadow: 0 18px 36px rgba(0, 50, 0, 0.15);
+    box-shadow: 0 18px 36px rgba(0, 67, 0, 0.14);
   }
   .nv-photo-item img {
     width: 100%;
@@ -1830,7 +2005,7 @@
     right: 0;
     bottom: 0;
     padding: 36px 16px 14px 16px;
-    background: linear-gradient(180deg, rgba(0, 26, 0, 0) 0%, rgba(0, 26, 0, 0.84) 100%);
+    background: linear-gradient(180deg, rgba(0, 67, 0, 0) 0%, rgba(0, 42, 0, 0.88) 100%);
     color: #ffffff;
     font-size: 13.5px;
     font-weight: 600;
@@ -1842,7 +2017,7 @@
     position: fixed;
     inset: 0;
     z-index: 10005;
-    background: rgba(4, 18, 4, 0.92);
+    background: rgba(0, 26, 0, 0.92);
     backdrop-filter: blur(8px);
     display: none;
     align-items: center;
@@ -1877,9 +2052,9 @@
   }
   .nv-lb-close, .nv-lb-prev, .nv-lb-next {
     position: fixed;
-    background: rgba(255, 255, 255, 0.14);
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(0, 67, 0, 0.85);
+    color: #eaee56;
+    border: 1.5px solid #eaee56;
     border-radius: 999px;
     width: 44px;
     height: 44px;
@@ -1893,14 +2068,14 @@
   .nv-lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
   .nv-lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
 
-  /* Bottom CTA Banner matching site design */
+  /* Bottom CTA Banner matching site design 1:1 */
   .nv-cta {
     background: #004300;
     color: #ffffff;
-    border-radius: 34px;
+    border-radius: 36px;
     padding: 44px 32px;
     text-align: center;
-    box-shadow: 0 20px 44px rgba(0, 56, 0, 0.14);
+    box-shadow: 0 20px 44px rgba(0, 67, 0, 0.14);
   }
   .nv-cta h2 {
     margin: 0 0 12px 0;
@@ -1916,7 +2091,7 @@
     margin: 0 auto 24px auto;
     max-width: 600px;
     font-size: 15.5px;
-    color: rgba(255, 255, 255, 0.9);
+    color: rgba(255, 255, 255, 0.90);
     line-height: 1.55;
   }
   .nv-cta .nv-actions {
@@ -1924,12 +2099,8 @@
   }
 
   @media (max-width: 960px) {
-    .v35-hdr-wrap header.framer-v4s4P {
-      padding: 8px 12px !important;
-      min-height: 56px !important;
-    }
     .nv-main {
-      padding: 82px 16px 48px 16px;
+      padding: 84px 16px 48px 16px;
     }
     .nv-hero {
       padding: 30px 22px;
@@ -1962,7 +2133,8 @@
   }
 </style>
 
-<div class="v35-hdr-wrap">
+
+<div class="framer-16u99dw-container site-hdr-top">
   <header class="framer-v4s4P framer-rvmrqn framer-v-86kn0j" data-framer-name="Tablet" style="background-color:rgba(255, 255, 255, 0.39);width:100%;will-change:transform;opacity:1;transform:none"><!--$--><a class="framer-usrhoq framer-153qrgx" data-framer-name="Logo" href="../index.html" data-framer-page-link-current="true" style="opacity: 1;"><div class="framer-1yvp66j" style="opacity: 1;"><div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0" data-framer-background-image-wrapper="true"><img decoding="auto" width="372" height="102" src="../framerusercontent.com/images/4ryAR9BOYgyjlOgHjKRl1BI0.png" alt="" style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:contain"></div></div></a><!--/$--><div class="framer-1sdlews" data-framer-name="Links" style="background-color: rgba(0, 0, 0, 0); opacity: 1;"><div class="framer-11xt7wd-container" style="opacity: 1;"><!--$--><a class="framer-GcJFc framer-szd5e2 framer-v-szd5e2 framer-7mmu41" data-framer-name="Variant 1" href="../index.html#uvod" tabindex="0" style="height: 100%; width: 100%; opacity: 1;"><div class="framer-1blsga1" data-framer-component-type="RichTextContainer" style="--extracted-r6o4lv: var(--token-9e150bb0-b803-499c-b7c6-ecae2f03ddb8, rgb(0, 67, 0)); --framer-link-text-color: rgb(0, 153, 255); --framer-link-text-decoration: underline; transform: translateY(-50%); opacity: 1;"><p class="framer-text" style="--font-selector:R0Y7RE0gU2Fucy02MDA=;--framer-font-family:&quot;DM Sans&quot;, &quot;DM Sans Placeholder&quot;, sans-serif;--framer-font-weight:600;--framer-letter-spacing:-0.015em;--framer-line-height:140%;--framer-text-alignment:left;--framer-text-color:var(--extracted-r6o4lv, var(--token-9e150bb0-b803-499c-b7c6-ecae2f03ddb8, rgb(0, 67, 0)))">Úvod</p></div></a><!--/$--></div><div class="framer-17qcfb4-container" style="opacity: 1;"><!--$--><a class="framer-4AYOs framer-ug0dvb framer-v-ug0dvb framer-1cnl5y7" data-framer-name="Ordinary" href="../o-mne/index.html" tabindex="0" style="height: 100%; width: 100%; opacity: 1;"><div class="framer-dvgnxu" data-framer-component-type="RichTextContainer" style="--extracted-r6o4lv: var(--token-9e150bb0-b803-499c-b7c6-ecae2f03ddb8, rgb(0, 67, 0)); --framer-paragraph-spacing: 0px; transform: none; opacity: 1;"><p class="framer-text" style="--font-selector:R0Y7RE0gU2Fucy02MDA=;--framer-font-family:&quot;DM Sans&quot;, &quot;DM Sans Placeholder&quot;, sans-serif;--framer-font-weight:600;--framer-letter-spacing:-0.015em;--framer-line-height:120%;--framer-text-alignment:left;--framer-text-color:var(--extracted-r6o4lv, var(--token-9e150bb0-b803-499c-b7c6-ecae2f03ddb8, rgb(0, 67, 0)))">O mně</p></div></a><!--/$--></div><div class="framer-17qcfb4-container v35-nav-novinky" data-v35-active="true" style="opacity: 1;"><a class="framer-4AYOs framer-ug0dvb framer-v-ug0dvb framer-1cnl5y7" data-framer-name="Ordinary" href="index.html" tabindex="0" style="height: 100%; width: 100%; opacity: 1;"><div class="framer-dvgnxu" data-framer-component-type="RichTextContainer" style="--extracted-r6o4lv: var(--token-9e150bb0-b803-499c-b7c6-ecae2f03ddb8, rgb(0, 67, 0)); --framer-paragraph-spacing: 0px; transform: none; opacity: 1;"><p class="framer-text" style="--font-selector:R0Y7RE0gU2Fucy02MDA=;--framer-font-family:&quot;DM Sans&quot;, &quot;DM Sans Placeholder&quot;, sans-serif;--framer-font-weight:600;--framer-letter-spacing:-0.015em;--framer-line-height:120%;--framer-text-alignment:left;--framer-text-color:var(--extracted-r6o4lv, var(--token-9e150bb0-b803-499c-b7c6-ecae2f03ddb8, rgb(0, 67, 0)))">Novinky</p></div></a></div><div class="framer-whf8m-container" style="opacity: 1;"><!--$--><a class="framer-sDWl1 framer-fbhptn framer-v-fbhptn framer-1b5wj7p" data-framer-name="Button-secondary" data-reset="button" href="../kontakt/index.html" tabindex="0" style="background-color: var(--token-9e150bb0-b803-499c-b7c6-ecae2f03ddb8, rgb(0, 67, 0)); border-radius: 100px; opacity: 1;"><div class="framer-j11kao" data-framer-component-type="RichTextContainer" style="--extracted-r6o4lv: var(--token-ff51e89b-774a-4603-8c9f-07cc11da3f1a, rgb(255, 255, 255)); --framer-link-text-color: rgb(0, 153, 255); --framer-link-text-decoration: underline; transform: none; opacity: 1;"><p class="framer-text" style="--font-selector:R0Y7RE0gU2Fucy01MDA=;--framer-font-family:&quot;DM Sans&quot;, &quot;DM Sans Placeholder&quot;, sans-serif;--framer-font-weight:500;--framer-letter-spacing:-0.015em;--framer-line-height:120%;--framer-text-color:var(--extracted-r6o4lv, var(--token-ff51e89b-774a-4603-8c9f-07cc11da3f1a, rgb(255, 255, 255)))">Kontakt</p></div></a><!--/$--></div></div></header>
 </div>
 
@@ -2141,6 +2313,30 @@
   <footer class="framer-wGQXI framer-7kIIn framer-i8w3k0 framer-v-1djok2l" data-framer-name="Tablet" style="height: 100%; width: 100%; opacity: 1;"><div class="framer-1tkpssa" data-framer-name="work-with-wrap" style="opacity: 1;"><div class="framer-1gtmmh4" data-framer-component-type="RichTextContainer" style="--framer-link-text-color: rgb(0, 153, 255); --framer-link-text-decoration: underline; transform: none; opacity: 1;"><p class="framer-text framer-styles-preset-193ifg6" data-styles-preset="aSUFPeiVv" style="--framer-text-alignment:left">Spolupracuji s</p></div><div class="framer-cgiq4k" style="height: auto; aspect-ratio: 5.47619 / 1; opacity: 1;"><div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0" data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy" width="230" height="42" src="../framerusercontent.com/images/krM7fBRqjV3JokQ6Vbznqi9Q.png" alt="pix4d tool" style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover"></div></div></div><div class="framer-mrxs21-container" style="opacity: 1;"><!--$--><a class="framer-NJsHX framer-7kIIn framer-1li6i4l framer-v-1li6i4l framer-vnd7w7" data-framer-name="Variant 1" data-highlight="true" href="../ochrana-osobnich-udaju/index.html" target="_blank" tabindex="0" style="height: 100%; width: 100%; opacity: 1;"><div class="framer-m50c05" data-framer-component-type="RichTextContainer" style="--framer-link-text-color: rgb(0, 153, 255); --framer-link-text-decoration: underline; transform: none; opacity: 1;"><p class="framer-text framer-styles-preset-193ifg6" data-styles-preset="aSUFPeiVv">Ochrana osobních údajů</p></div></a><!--/$--></div><div class="framer-hcvcsq-container" style="opacity: 1;"><!--$--><a class="framer-NJsHX framer-7kIIn framer-1li6i4l framer-v-13my8ky framer-vnd7w7" data-framer-name="Variant 2" data-highlight="true" href="../cookies/index.html" target="_blank" tabindex="0" style="height: 100%; width: 100%; opacity: 1;"><div class="framer-m50c05" data-framer-component-type="RichTextContainer" style="--framer-link-text-color: rgb(0, 153, 255); --framer-link-text-decoration: underline; transform: none; opacity: 1;"><p class="framer-text framer-styles-preset-193ifg6" data-styles-preset="aSUFPeiVv">Zásady používání cookies</p></div></a><!--/$--></div><div class="framer-5rv97f-container" style="opacity: 1;"><!--$--><a class="framer-NJsHX framer-7kIIn framer-1li6i4l framer-v-g107jq framer-vnd7w7" data-framer-name="Variant 3" data-highlight="true" href="../obchodni-podminky/index.html" target="_blank" tabindex="0" style="height: 100%; width: 100%; opacity: 1;"><div class="framer-m50c05" data-framer-component-type="RichTextContainer" style="--framer-link-text-color: rgb(0, 153, 255); --framer-link-text-decoration: underline; transform: none; opacity: 1;"><p class="framer-text framer-styles-preset-193ifg6" data-styles-preset="aSUFPeiVv">Obchodní podmínky</p></div></a><!--/$--></div><div class="framer-1n1r9uj" data-framer-name="social-icons-wrap" style="opacity: 1;"><!--$--><a as="a" class="framer-10zggdv framer-n382b5" href="https://www.instagram.com/janek_koukal?igsh=MWY3cG92b2hqdmMxbA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" style="opacity: 1;"><div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0" data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy" width="40" height="40" src="../framerusercontent.com/images/SWqMZ6QWPJzWRPYl2jHyzIkVcLM.svg" alt="" style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover"></div></a><!--/$--><!--$--><a as="a" class="framer-be583z framer-n382b5" href="https://www.facebook.com/share/1KtkwofE6z/?mibextid=wwXIfr" target="_blank" rel="noopener" style="border-radius: 9px; opacity: 1;"><div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0" data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy" width="40" height="40" src="../framerusercontent.com/images/tLkvgavLmh2wy6e6VbmUCA3QRk.svg" alt="" style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover"></div></a><!--/$--></div></footer>
 </div>
 
+
+<script id="v37-novinky-header-scroll">
+document.addEventListener("DOMContentLoaded", function () {
+  var hdrWrap = document.querySelector(".framer-16u99dw-container, .framer-10qcm5f-container, .framer-1d1f5cp-container");
+  if (!hdrWrap) return;
+  hdrWrap.classList.add("site-hdr-top");
+  var lastScrollY = window.scrollY || window.pageYOffset || 0;
+  window.addEventListener("scroll", function () {
+    var curY = window.scrollY || window.pageYOffset || 0;
+    if (curY <= 16) {
+      hdrWrap.classList.remove("is-hidden-down");
+      hdrWrap.classList.remove("is-scrolled-up");
+    } else if (curY > lastScrollY + 4 && curY > 80) {
+      hdrWrap.classList.add("is-hidden-down");
+      hdrWrap.classList.remove("is-scrolled-up");
+    } else if (curY < lastScrollY - 4) {
+      hdrWrap.classList.remove("is-hidden-down");
+      hdrWrap.classList.add("is-scrolled-up");
+    }
+    lastScrollY = curY;
+  }, { passive: true });
+});
+</script>
+
 <script id="v35-novinky-lightbox">
 document.addEventListener("DOMContentLoaded", function () {
   var items = Array.from(document.querySelectorAll("#nv-gallery-grid .nv-photo-item"));
@@ -2268,7 +2464,7 @@ document.addEventListener("DOMContentLoaded", function () {
     bottom: -5px !important;
     height: 2.5px !important;
     border-radius: 99px !important;
-    background: #7ac100 !important;
+    background: #004300 !important;
   }
   header.framer-v4s4P .framer-whf8m-container a,
   header.framer-v4s4P .framer-9r131v-container a {
@@ -2863,7 +3059,7 @@ document.addEventListener("DOMContentLoaded", function () {
           '<div class="ai-owl-badge">' +
             '<div class="ai-owl-avatar">' + owlSvg + '</div>' +
             '<div>' +
-              '<strong>Strážce úrody AI · Sovička</strong>' +
+              '<strong>Sovík · Strážce úrody AI</strong>' +
               '<span id="v35-ai-status-line">Gemini 3.5 Flash Lite · Drony, Novinky &amp; 3D</span>' +
             '</div>' +
           '</div>' +
@@ -2889,9 +3085,9 @@ document.addEventListener("DOMContentLoaded", function () {
           '<button type="submit" class="ai-chat-go">Poslat</button>' +
         '</form>' +
       '</div>' +
-      '<button type="button" class="ai-chat-bubble" id="ai-chat-bubble" aria-expanded="false" aria-controls="ai-chat-window" aria-label="Otevřít AI Sovičku">' +
-        owlSvg +
-        '<span>SOVA AI</span>' +
+      '<button type="button" class="ai-chat-bubble v38-owl-btn" id="ai-chat-bubble" aria-expanded="false" aria-controls="ai-chat-window" aria-label="Otevřít asistenta Sovíka AI">' +
+        '<span class="v38-btn-inner"><img class="v38-btn-owl-img" src="' + rootRel + 'media-novinky/sova-tlacitko.webp" alt="Sovík AI"></span>' +
+        '<span class="v38-btn-ai-pill">AI</span>' +
       '</button>' +
       '<a class="wa-phone-bubble" href="https://wa.me/420604353393?text=Dobr%C3%BD%20den%2C%20oz%C3%BDv%C3%A1m%20se%20ohledn%C4%9B%20slu%C5%BEeb%20Str%C3%A1%C5%BEce%20%C3%BArody." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp telefon">' +
         waSvg +
@@ -2925,6 +3121,9 @@ document.addEventListener("DOMContentLoaded", function () {
         var stg = document.getElementById("v35-owl-stage");
         if (sp) sp.remove();
         if (stg) stg.remove();
+        var lstg = document.getElementById("v38-land-stage");
+        if (lstg) lstg.remove();
+        openBtn.classList.remove("v38-pre-landing");
         setTimeout(function () { inputEl.focus(); }, 40);
       } else {
         winEl.classList.remove("is-open");
@@ -3167,6 +3366,22 @@ document.addEventListener("DOMContentLoaded", function () {
         };
       }
 
+            // 2b. Practical workshops & 1-on-1 / small group drone training (max 4-5 people, price by agreement)
+      if (hasAny(q, ["workshop", "skolen", "kurz", "naucit", "vyuk", "ukazk.*v.*teren", "den s dron", "nadsec", "nadsenc", "prax", "mentor"])) {
+        state.topic = "Praktický workshop s dronem v terénu";
+        return {
+          text: pickVariant("workshop", [
+            "Húú, určitě! \uD83E\uDD89\uD83D\uDE81 Po domluvě děláme i praktické workshopy přímo v terénu – buď individuálně pro 1 člověka, nebo pro menší skupinku max. 4–5 lidí. Ukážu ti v praxi vše od přípravy letu a snímkování až po zpracování dat. Cena je vždy dle domluvy a rozsahu. Napiš, co tě zajímá nejvíc, nebo to rovnou přilož k formuláři pro Honzu!",
+            "Jasně, pro nadšence i zemědělce děláme po domluvě praktické workshopy (1 na 1 nebo malá skupinka do 4–5 lidí). \uD83E\uDD89\uD83C\uDF3F Všechno si projdeme živě v terénu bez zbytečné teorie, cena dle domluvy a rozsahu."
+          ]),
+          jumps: [
+            { label: "Přiložit k formuláři", action: "attach" },
+            { label: "WhatsApp", target: "https://wa.me/420604353393", wa: true },
+            { label: "Novinky & Rádio", target: "novinky/index.html" }
+          ]
+        };
+      }
+
       // 3. Jokes & owl banter
       if (hasAny(q, ["vtip", "srand", "hlask", "zasmej", "zavtipk", "legrace", "pobav", "dal vtip", "jeste jeden"])) {
         return {
@@ -3229,7 +3444,7 @@ document.addEventListener("DOMContentLoaded", function () {
         state.topic = "Strážce úrody - služby a příběh";
         return {
           text: pickVariant("about", [
-            "Húú, rád povím! \uD83E\uDD89\uD83C\uDF3F Strážce úrody je značka Bc. Jana Koukala (IČO 21225753, Loštice / Mohelnice / Olomoucký kraj), kde propojujeme drony, přesná data a selský rozum. Umíme letecké snímkování (kategorie A2), výpočty kubatur, 3D modely staveb a terénu v PIX4D (ukázky na koukal96.github.io/3D/), vegetační mapy NDVI/NDRE, variabilní hnojení VRA, digitální model terénu DMT, kontrolu závlah termokamerou i reporty škod pro zemědělce, SZIF a pojišťovny. Mrknout můžeš i na záložku Novinky s rozhovorem pro Rádio Olomouc!",
+            "Húú, rád povím! \uD83E\uDD89\uD83C\uDF3F Strážce úrody je značka Bc. Jana Koukala (IČO 21225753, Loštice / Mohelnice / Olomoucký kraj), kde propojujeme drony, přesná data a selský rozum. Umíme letecké snímkování (kategorie A2), výpočty kubatur, 3D modely staveb a terénu v PIX4D (ukázky na koukal96.github.io/3D/), vegetační mapy NDVI/NDRE, variabilní hnojení VRA, digitální model terénu DMT, kontrolu závlah termokamerou i reporty škod pro zemědělce, SZIF a pojišťovny. Pro nadšence a zemědělce děláme po domluvě i praktické workshopy v terénu (1 osoba nebo skupinka max. 4–5 lidí, cena dle domluvy a rozsahu) – a mrknout můžeš i na záložku Novinky s rozhovorem pro Rádio Olomouc!",
             "Júú, to je moje oblíbené téma! \uD83E\uDD89\u2728 Strážce úrody hlídá úrodu, porosty i terén z ptačí perspektivy. Za projektem stojí Bc. Jan Koukal a rád tě navedu dál nebo ti pomohu sepsat podklad pro Honzu."
           ]),
           jumps: [
@@ -3358,7 +3573,7 @@ document.addEventListener("DOMContentLoaded", function () {
       renderPills();
       renderBubble({
         role: "bot",
-        text: "Júú, zdravím! Húú, já jsem Strážce úrody a létám s drony. \uD83E\uDD89\uD83D\uDE81 Jak mohu pomoci? Povídejme si úplně přirozeně – o kubaturách, fotogrammetrii, termovizi, 3D modelech, NDVI/VRA, Novinkách z Českého rozhlasu Olomouc nebo si klidně řekni o soví vtípek!",
+        text: "Ahoj! Já jsem tvůj asistent Sovík \uD83E\uDD89\uD83D\uDE81 Jak ti mohu pomoci? Povídejme si úplně přirozeně – o kubaturách, fotogrammetrii, termovizi, 3D modelech, NDVI/VRA, praktických workshopech v terénu, Novinkách z Rádia Olomouc nebo si klidně řekni o soví vtípek!",
         jumps: [
           { label: "Novinky & Rádio", target: "novinky/index.html" },
           { label: "Ukázky 3D modelů", target: MODELS_3D_URL, is3d: true },
@@ -3497,134 +3712,640 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     // =========================================================
-    // REAL TRANSPARENT OWL FLIGHT (v36 - 100% bulletproof across ALL pages!)
-    // Flies smoothly across the full screen from near the Strážce Úrody logo
-    // directly onto SOVA AI -> "Ahoj, jak ti mohu pomoci?" -> rolls into SOVA AI
+    // SEAMLESS 2-STAGE REAL OWL CHOREOGRAPHY (v38)
+    // 1. Button starts hidden -> 2. Owl flies silently from Strážce Úrody logo
+    // 3. Seamless handoff to branch landing + blink (sova-pristani-vetev.webp)
+    // 4. Circular brand ring blooms around perched owl -> clickable Sovík AI button
+    // 5. Speech bubble: "Ahoj, já jsem tvůj asistent Sovík" -> smoothly rolls in!
     // =========================================================
     if (!winEl.classList.contains("is-open")) {
+      openBtn.classList.add("v38-pre-landing");
+
       setTimeout(function () {
-        if (winEl.classList.contains("is-open")) return;
+        if (winEl.classList.contains("is-open")) {
+          openBtn.classList.remove("v38-pre-landing");
+          return;
+        }
         var oldStage = document.getElementById("v35-owl-stage");
         if (oldStage) oldStage.remove();
+        var oldLand = document.getElementById("v38-land-stage");
+        if (oldLand) oldLand.remove();
         var oldSp = document.getElementById("v35-owl-speech");
         if (oldSp) oldSp.remove();
 
         var logoEl = document.querySelector("header.framer-v4s4P a.framer-usrhoq");
         var logoRect = logoEl ? logoEl.getBoundingClientRect() : { left: 20, bottom: 56 };
-        var initTarget = openBtn.getBoundingClientRect();
-        if (!initTarget || initTarget.width === 0) return;
-
         var isMob = window.innerWidth <= 768;
-        var owlW = isMob ? 128 : 170;
-        var owlH = isMob ? 72 : 96;
 
-        // Start cleanly near the Strážce Úrody logo on the left (never clipped at top)
+        // Preload landing & button images right away so zero frame delay occurs at handoff
+        var preLand = new Image();
+        preLand.src = rootRel + "media-novinky/sova-pristani-vetev.webp";
+        var preBtn = new Image();
+        preBtn.src = rootRel + "media-novinky/sova-tlacitko.webp";
+
+        var flyW = isMob ? 124 : 164;
+        var flyH = isMob ? 70 : 92;
+        var landW = isMob ? 196 : 246;
+        var landH = Math.round(landW * 146 / 260);
+
+        // Compute future button center from the WhatsApp button right below it (always visible!)
+        function getTargetCenter() {
+          var waBtn = wrap.querySelector(".wa-phone-bubble");
+          var bSize = isMob ? 60 : 68;
+          var gap = isMob ? 9 : 12;
+          if (waBtn) {
+            var wr = waBtn.getBoundingClientRect();
+            if (wr && wr.width > 0) {
+              return {
+                cx: wr.left + wr.width / 2,
+                cy: wr.top - gap - bSize / 2
+              };
+            }
+          }
+          var or = openBtn.getBoundingClientRect();
+          return {
+            cx: (or && or.width > 0) ? (or.left + or.width / 2) : (window.innerWidth - 54),
+            cy: (or && or.height > 0) ? (or.top + or.height / 2) : (window.innerHeight - 190)
+          };
+        }
+
+        // Start cleanly near the Strážce Úrody logo on the left
         var startX = Math.max(8, logoRect.left + 4);
         var startY = Math.max(58, logoRect.bottom + 2);
 
-        var stage = document.createElement("div");
-        stage.id = "v35-owl-stage";
-        stage.setAttribute("aria-hidden", "true");
-        stage.style.setProperty("position", "fixed", "important");
-        stage.style.setProperty("left", "0px", "important");
-        stage.style.setProperty("top", "0px", "important");
-        stage.style.setProperty("z-index", "9998", "important");
-        stage.style.setProperty("pointer-events", "none", "important");
-        stage.style.setProperty("transform", "translate3d(" + startX + "px," + startY + "px,0) scale(0.84)", "important");
-        stage.style.setProperty("opacity", "0.01", "important");
+        var flyStage = document.createElement("div");
+        flyStage.id = "v35-owl-stage";
+        flyStage.setAttribute("aria-hidden", "true");
+        flyStage.style.setProperty("position", "fixed", "important");
+        flyStage.style.setProperty("left", "0px", "important");
+        flyStage.style.setProperty("top", "0px", "important");
+        flyStage.style.setProperty("z-index", "9998", "important");
+        flyStage.style.setProperty("pointer-events", "none", "important");
+        flyStage.style.setProperty("transform", "translate3d(" + startX + "px," + startY + "px,0) scale(0.82)", "important");
+        flyStage.style.setProperty("opacity", "0.01", "important");
 
-        var img = document.createElement("img");
-        img.id = "v35-owl-img";
-        img.src = rootRel + "media-novinky/sova-let.webp";
-        img.alt = "";
-        stage.appendChild(img);
-        document.body.appendChild(stage);
+        var flyImg = document.createElement("img");
+        flyImg.id = "v35-owl-img";
+        flyImg.style.width = flyW + "px";
+        flyImg.style.height = flyH + "px";
+        flyImg.src = rootRel + "media-novinky/sova-let.webp";
+        flyImg.alt = "";
+        flyStage.appendChild(flyImg);
+        document.body.appendChild(flyStage);
 
-        var durationMs = isMob ? 4200 : 5400;
+        var flyDuration = isMob ? 2800 : 3500;
         var t0 = null;
 
-        function easeInOutQuad(t) {
-          return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        function easeInOutSine(t) {
+          return -(Math.cos(Math.PI * t) - 1) / 2;
         }
 
         function stepFlight(ts) {
           if (winEl.classList.contains("is-open")) {
-            if (stage.parentNode) stage.remove();
+            if (flyStage.parentNode) flyStage.remove();
+            openBtn.classList.remove("v38-pre-landing");
             return;
           }
           if (t0 === null) t0 = ts;
-          var p = Math.min(1, (ts - t0) / durationMs);
-          var e = easeInOutQuad(p);
+          var p = Math.min(1, (ts - t0) / flyDuration);
+          var e = easeInOutSine(p);
 
-          // Live target rect so even if user resizes/scrolls, owl lands dead-center above SOVA AI
-          var tr = openBtn.getBoundingClientRect();
-          var endX = Math.min(window.innerWidth - owlW + 30, tr.left + tr.width * 0.5 - owlW * 0.40);
-          var endY = Math.max(58, tr.top - owlH * 0.88 + 4);
+          // Target handoff point = exact center of owl in Frame 0 of sova-pristani-vetev.webp (22.6% X, 31% Y)!
+          // While Frame 29 perched owl sits dead-center (50.6% X, 49.5% Y) over the future Sovík AI circle button!
+          var tc = getTargetCenter();
+          var landLeft = Math.min(window.innerWidth - landW + 18, tc.cx - landW * 0.506);
+          var landTop = Math.max(54, tc.cy - landH * 0.495);
 
-          // Smooth gentle swooping arc across the entire viewport
-          var arcLift = Math.sin(p * Math.PI) * (isMob ? -36 : -68);
-          var curX = startX + (endX - startX) * e;
-          var curY = startY + (endY - startY) * e + arcLift;
-          var curScale = 0.82 + 0.22 * Math.sin(p * Math.PI * 0.85) + 0.18 * e * (1 - 0.15);
-          if (curScale > 1.06) curScale = 1.06;
-          if (p > 0.85) curScale = 1.0 + (1.0 - p) * 0.25;
-          var curOpacity = p < 0.12 ? Math.max(0.01, p / 0.12) : 1;
+          var handoffX = landLeft + landW * 0.226 - flyW * 0.48;
+          var handoffY = landTop + landH * 0.310 - flyH * 0.48;
 
-          stage.style.setProperty(
+          var arcLift = Math.sin(p * Math.PI) * (isMob ? -26 : -54);
+          var curX = startX + (handoffX - startX) * e;
+          var curY = startY + (handoffY - startY) * e + arcLift;
+          var curScale = 0.80 + 0.20 * e;
+          var curOpacity = p < 0.14 ? Math.max(0.01, p / 0.14) : 1;
+
+          flyStage.style.setProperty(
             "transform",
             "translate3d(" + curX.toFixed(1) + "px," + curY.toFixed(1) + "px,0) scale(" + curScale.toFixed(3) + ")",
             "important"
           );
-          stage.style.setProperty("opacity", curOpacity.toFixed(3), "important");
+          flyStage.style.setProperty("opacity", curOpacity.toFixed(3), "important");
 
           if (p < 1) {
             requestAnimationFrame(stepFlight);
             return;
           }
 
-          // Landed directly above SOVA AI -> switch to perched owl + unfold greeting bubble
-          img.src = rootRel + "media-novinky/sova-posed.webp";
+          // STAGE 2: Seamless crossfade into branch landing + wing fold + blink!
+          var landStage = document.createElement("div");
+          landStage.id = "v38-land-stage";
+          landStage.setAttribute("aria-hidden", "true");
+          landStage.style.width = landW + "px";
+          landStage.style.height = landH + "px";
+          landStage.style.transform = "translate3d(" + landLeft.toFixed(1) + "px," + landTop.toFixed(1) + "px,0)";
+          landStage.style.opacity = "0";
 
-          var speech = document.createElement("div");
-          speech.id = "v35-owl-speech";
-          speech.textContent = "Ahoj, jak ti mohu pomoci?";
-          var liveRect = openBtn.getBoundingClientRect();
-          speech.style.right = Math.round(window.innerWidth - liveRect.left + 12) + "px";
-          speech.style.bottom = Math.round(window.innerHeight - liveRect.top + 6) + "px";
-          document.body.appendChild(speech);
+          var landImg = document.createElement("img");
+          landImg.id = "v38-land-img";
+          // Fresh query param guarantees 1-shot WebP always starts cleanly from Frame 0
+          landImg.src = rootRel + "media-novinky/sova-pristani-vetev.webp?play=" + Date.now();
+          landImg.alt = "";
+          landStage.appendChild(landImg);
+          document.body.appendChild(landStage);
 
           requestAnimationFrame(function () {
-            speech.classList.add("is-visible");
+            landStage.style.opacity = "1";
+            flyStage.style.transition = "opacity 0.20s ease";
+            flyStage.style.setProperty("opacity", "0", "important");
           });
+          setTimeout(function () {
+            if (flyStage.parentNode) flyStage.remove();
+          }, 240);
 
-          var cleaned = false;
-          function rollUp() {
-            if (cleaned) return;
-            cleaned = true;
-            speech.classList.remove("is-visible");
-            speech.classList.add("is-rolling");
+          // STAGE 3: Right after owl lands on branch and finishes blinking (~2500ms), bloom the circular Sovík AI button around it!
+          setTimeout(function () {
+            openBtn.classList.remove("v38-pre-landing");
+            openBtn.classList.add("v38-just-formed");
+
+            // Smoothly shrink & dissolve the wider landing overlay right into the newly formed circle button
+            landStage.style.opacity = "0";
+            landStage.style.transform = "translate3d(" + landLeft.toFixed(1) + "px," + landTop.toFixed(1) + "px,0) scale(0.62)";
             setTimeout(function () {
-              img.classList.add("is-rolling");
-            }, 140);
+              if (landStage.parentNode) landStage.remove();
+            }, 380);
             setTimeout(function () {
-              if (speech.parentNode) speech.remove();
-              if (stage.parentNode) stage.remove();
-            }, 780);
-          }
+              openBtn.classList.remove("v38-just-formed");
+            }, 1050);
 
-          speech.addEventListener("click", function () {
-            rollUp();
-            setOpen(true);
-          });
+            if (winEl.classList.contains("is-open")) return;
 
-          setTimeout(rollUp, 4200);
+            // STAGE 4: Unfold friendly speech bubble next to the newly formed Sovík AI button
+            setTimeout(function () {
+              if (winEl.classList.contains("is-open")) return;
+              var speech = document.createElement("div");
+              speech.id = "v35-owl-speech";
+              speech.textContent = "Ahoj, já jsem tvůj asistent Sovík \uD83E\uDD89";
+              var liveRect = openBtn.getBoundingClientRect();
+              speech.style.right = Math.round(window.innerWidth - liveRect.left + 12) + "px";
+              speech.style.bottom = Math.round(window.innerHeight - liveRect.top - liveRect.height * 0.62) + "px";
+              document.body.appendChild(speech);
+
+              requestAnimationFrame(function () {
+                speech.classList.add("is-visible");
+              });
+
+              var cleaned = false;
+              function rollUpSpeech() {
+                if (cleaned) return;
+                cleaned = true;
+                speech.classList.remove("is-visible");
+                speech.classList.add("is-rolling");
+                setTimeout(function () {
+                  if (speech.parentNode) speech.remove();
+                }, 460);
+              }
+
+              speech.addEventListener("click", function () {
+                rollUpSpeech();
+                setOpen(true);
+              });
+
+              setTimeout(rollUpSpeech, 4800);
+            }, 260);
+          }, 2520);
         }
 
         requestAnimationFrame(stepFlight);
-      }, 650);
+      }, 380);
     }
   }, 450);
 });
+</script>
+
+<style id="v37-pwa-style">
+  /* Brand-consistent active underline on Novinky (strictly #004300) */
+  header.framer-v4s4P .v35-nav-novinky[data-v35-active="true"] p::after {
+    background: #004300 !important;
+  }
+
+  /* Compact PWA install button inside SOVA AI toolbar */
+  .ai-toolbar {
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+  .ai-tool-btn.is-app {
+    background: #eaee56 !important;
+    color: #004300 !important;
+    border: 1px solid #004300 !important;
+    font-weight: 700 !important;
+  }
+  .ai-tool-btn.is-app:hover {
+    background: #004300 !important;
+    color: #eaee56 !important;
+  }
+  .ai-pwa-card {
+    margin-top: 8px;
+    background: #004300;
+    color: #ffffff;
+    border: 1.5px solid #eaee56;
+    border-radius: 14px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .ai-pwa-card strong {
+    color: #eaee56;
+  }
+</style>
+
+<script id="v37-pwa-chatbot-installer">
+(function () {
+  var isSub = /\/(o-mne|kontakt|novinky|obchodni-podminky|ochrana-osobnich-udaju|cookies)\//.test(window.location.pathname) || /\/(o-mne|kontakt|novinky|obchodni-podminky|ochrana-osobnich-udaju|cookies)\//.test(window.location.href);
+  var rel = isSub ? "../" : "";
+  var deferredPrompt = null;
+
+  // Register lightweight Service Worker so Android/Chrome/Edge show native 1-click install dialog
+  if ("serviceWorker" in navigator && /^https?:/.test(window.location.protocol)) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register(rel + "sw.js").catch(function () {});
+    });
+  }
+
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+  });
+
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  }
+
+  function isIOS() {
+    var ua = window.navigator.userAgent || "";
+    return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+
+  function appendPwaBubble(bodyEl, htmlText) {
+    if (!bodyEl) return;
+    var div = document.createElement("div");
+    div.className = "ai-bubble-msg bot";
+    div.innerHTML = htmlText;
+    bodyEl.appendChild(div);
+    bodyEl.scrollTop = bodyEl.scrollHeight;
+  }
+
+  async function triggerInstallApp(bodyEl) {
+    if (isStandalone()) {
+      appendPwaBubble(
+        bodyEl,
+        "Strážce úrody už máš uloženého na ploše jako aplikaci s naším logem! \uD83E\uDD89\u2705"
+      );
+      return;
+    }
+
+    if (deferredPrompt) {
+      try {
+        deferredPrompt.prompt();
+        var choice = await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        if (choice && choice.outcome === "accepted") {
+          appendPwaBubble(
+            bodyEl,
+            "Paráda! \uD83E\uDD89\u2705 Ikona <strong>Strážce úrody</strong> se právě ukládá na tvoji plochu. Kdykoliv na ni klepneš, otevře se web rovnou na celou obrazovku."
+          );
+        } else {
+          appendPwaBubble(
+            bodyEl,
+            "Nevadí – tlačítko <strong>Na plochu</strong> tady zůstává, kdykoliv si to rozmyslíš. \uD83E\uDD89"
+          );
+        }
+        return;
+      } catch (err) {}
+    }
+
+    if (isIOS()) {
+      appendPwaBubble(
+        bodyEl,
+        "Na iPhonu / iPadu si ikonu <strong>Strážce úrody</strong> přidáš na plochu za 3 sekundy: \uD83E\uDD89\uD83D\uDCF1" +
+        '<div class="ai-pwa-card">' +
+          '1. Klepni dole v Safari na ikonu <strong>Sdílet</strong> (čtvereček se šipkou nahoru).<br>' +
+          '2. Sjeď níž a klepni na <strong>Přidat na plochu</strong>.<br>' +
+          '3. Potvrď vpravo nahoře <strong>Přidat</strong> – na ploše se objeví logo Strážce úrody!' +
+        '</div>'
+      );
+      return;
+    }
+
+    // Android Firefox / Samsung / Desktop Safari / Chrome where native prompt isn't active yet
+    appendPwaBubble(
+      bodyEl,
+      "Přidej si <strong>Strážce úrody</strong> jako rychlou ikonu s naším logem přímo na plochu: \uD83E\uDD89\uD83D\uDCF2" +
+      '<div class="ai-pwa-card">' +
+        '• <strong>Android (Chrome / Edge):</strong> klepni vpravo nahoře na <strong>⋮</strong> → <strong>Přidat na plochu / Nainstalovat aplikaci</strong>.<br>' +
+        '• <strong>Počítač (Chrome / Edge):</strong> klikni na ikonu instalace v pravé části adresního řádku (nebo <strong>⋮ → Uložit a sdílet → Nainstalovat stránku jako aplikaci</strong>).' +
+      '</div>'
+    );
+  }
+
+  window.__strazceTriggerAppInstall = triggerInstallApp;
+
+  document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function () {
+      var toolbar = document.querySelector("#ai-chat-window .ai-toolbar");
+      var bodyEl = document.getElementById("ai-chat-body");
+      var barForm = document.getElementById("ai-chat-bar");
+      var inputEl = document.getElementById("ai-chat-field");
+      if (!toolbar || !bodyEl) return;
+
+      if (!document.getElementById("ai-install-app-btn")) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "ai-tool-btn is-app";
+        btn.id = "ai-install-app-btn";
+        btn.textContent = "Na plochu";
+        btn.title = "Uložit Strážce úrody na plochu s naším logem";
+        btn.addEventListener("click", function () {
+          triggerInstallApp(bodyEl);
+        });
+        toolbar.appendChild(btn);
+      }
+
+      // Also intercept user typing "stáhnout aplikaci / na plochu / ikona / appka" in chat so SOVA AI triggers installer directly!
+      if (barForm && inputEl) {
+        barForm.addEventListener("submit", function (e) {
+          var raw = (inputEl.value || "").trim();
+          var q = raw.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+          if (/(stahnout aplikac|stahni aplikac|na plochu|ulozt.*ploch|uloz.*ploch|pridat.*ploch|appk|aplikac|zkratk|ikon.*na.*ploch)/.test(q)) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            inputEl.value = "";
+            var uDiv = document.createElement("div");
+            uDiv.className = "ai-bubble-msg user";
+            uDiv.textContent = raw;
+            bodyEl.appendChild(uDiv);
+            bodyEl.scrollTop = bodyEl.scrollHeight;
+            triggerInstallApp(bodyEl);
+          }
+        }, true);
+      }
+    }, 650);
+  });
+})();
+</script>
+
+
+<style id="v38-scroll-reveal-style">
+  /* Smooth, non-intrusive scroll reveal matching original Framer pacing */
+  .v38-sr-pending {
+    opacity: 0 !important;
+    transition: opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1), transform 0.82s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    will-change: opacity, transform;
+  }
+  .v38-sr-pending.v38-sr-from-up {
+    transform: translate3d(0, 46px, 0) !important;
+  }
+  .v38-sr-pending.v38-sr-from-left {
+    transform: translate3d(-48px, 0, 0) !important;
+  }
+  .v38-sr-pending.v38-sr-from-right {
+    transform: translate3d(48px, 0, 0) !important;
+  }
+  .v38-sr-revealed {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1), transform 0.82s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+  @media (max-width: 900px) {
+    /* On phones/tablets slide cleanly from bottom so nothing ever triggers horizontal overflow */
+    .v38-sr-pending.v38-sr-from-left,
+    .v38-sr-pending.v38-sr-from-right {
+      transform: translate3d(0, 34px, 0) !important;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .v38-sr-pending,
+    .v38-sr-revealed {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+
+
+<style id="v38-real-owl-button-style">
+  /* Real perched blinking owl inside the circular AI button + crisp tiny "AI" pill */
+  #ai-chat-bubble.v38-owl-btn {
+    width: 68px !important;
+    height: 68px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    position: relative !important;
+    overflow: visible !important;
+    background: radial-gradient(circle at 50% 42%, #0e630e 0%, #004300 78%) !important;
+    border: 2.5px solid #eaee56 !important;
+    box-shadow: 0 10px 26px rgba(0, 67, 0, 0.36) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, box-shadow 0.25s ease !important;
+  }
+  #ai-chat-bubble.v38-owl-btn:hover {
+    transform: translateY(-2px) scale(1.05) !important;
+    box-shadow: 0 14px 32px rgba(0, 67, 0, 0.48) !important;
+  }
+  #ai-chat-bubble.v38-owl-btn .v38-btn-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #ai-chat-bubble.v38-owl-btn .v38-btn-owl-img {
+    width: 108% !important;
+    height: 108% !important;
+    object-fit: cover !important;
+    display: block !important;
+    pointer-events: none !important;
+  }
+  #ai-chat-bubble.v38-owl-btn .v38-btn-ai-pill {
+    position: absolute !important;
+    bottom: -6px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background: #eaee56 !important;
+    color: #004300 !important;
+    border: 1.5px solid #004300 !important;
+    border-radius: 999px !important;
+    padding: 1px 7px !important;
+    font-family: "DM Sans", sans-serif !important;
+    font-size: 9.5px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.06em !important;
+    white-space: nowrap !important;
+    box-shadow: 0 3px 8px rgba(0, 40, 0, 0.28) !important;
+    pointer-events: none !important;
+  }
+
+  /* Hidden pre-landing state (nothing there until the owl lands & blinks!) */
+  #ai-chat-bubble.v38-owl-btn.v38-pre-landing {
+    opacity: 0 !important;
+    transform: scale(0.18) !important;
+    pointer-events: none !important;
+  }
+
+  /* Bloom animation right as the circle forms around the perched owl */
+  @keyframes v38RingBloom {
+    0% {
+      transform: scale(0.72);
+      opacity: 0.9;
+    }
+    100% {
+      transform: scale(1.42);
+      opacity: 0;
+    }
+  }
+  #ai-chat-bubble.v38-owl-btn.v38-just-formed::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    border: 3px solid #eaee56;
+    pointer-events: none;
+    animation: v38RingBloom 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  /* Landing overlay stage (transparent branch + owl landing + blink) */
+  #v38-land-stage {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 9998;
+    pointer-events: none;
+    user-select: none;
+    transition: opacity 0.24s ease, transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+  #v38-land-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.24));
+  }
+
+  @media (max-width: 900px) {
+    #ai-chat-bubble.v38-owl-btn {
+      width: 60px !important;
+      height: 60px !important;
+    }
+    #ai-chat-bubble.v38-owl-btn .v38-btn-ai-pill {
+      font-size: 8.5px !important;
+      padding: 1px 6px !important;
+      bottom: -5px !important;
+    }
+  }
+</style>
+
+
+<script id="v38-scroll-reveal-engine">
+(function () {
+  function initScrollReveal() {
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var candidates = [];
+
+    // 1. Original Framer scroll-animated sections (identified by will-change:transform + opacity:0)
+    document.querySelectorAll('[data-framer-root] [style*="will-change:transform"]').forEach(function (el) {
+      var st = el.getAttribute("style") || "";
+      if (/opacity\s*:\s*0(?:\s*;|$)/.test(st)) {
+        candidates.push({ el: el, origStyle: st });
+      }
+    });
+
+    // 2. Novinky page cards & sections (gentle staggered reveal)
+    document.querySelectorAll(".nv-kpi-card, .nv-card, .nv-step-card, .nv-photo-item, .nv-cta").forEach(function (el) {
+      candidates.push({ el: el, origStyle: "translateY(40px)" });
+    });
+
+    if (!candidates.length) return;
+
+    function revealEl(el) {
+      el.classList.remove("v38-sr-pending", "v38-sr-from-up", "v38-sr-from-left", "v38-sr-from-right");
+      el.classList.add("v38-sr-revealed");
+    }
+
+    if (reduced || typeof IntersectionObserver === "undefined") {
+      candidates.forEach(function (item) { revealEl(item.el); });
+      return;
+    }
+
+    var vh = window.innerHeight || 800;
+    var toObserve = [];
+
+    candidates.forEach(function (item) {
+      var el = item.el;
+      var st = item.origStyle;
+      var rect = el.getBoundingClientRect();
+
+      // Anything already above or well inside initial viewport reveals right away
+      if (rect.top < vh * 0.90) {
+        revealEl(el);
+        return;
+      }
+
+      el.classList.add("v38-sr-pending");
+      if (st.indexOf("translateX(-") !== -1) el.classList.add("v38-sr-from-left");
+      else if (st.indexOf("translateX(") !== -1) el.classList.add("v38-sr-from-right");
+      else el.classList.add("v38-sr-from-up");
+      toObserve.push(el);
+    });
+
+    if (!toObserve.length) return;
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting || entry.boundingClientRect.top < (window.innerHeight || 800) * 0.92) {
+          revealEl(entry.target);
+          io.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.08,
+      rootMargin: "0px 0px -6% 0px"
+    });
+
+    toObserve.forEach(function (el) { io.observe(el); });
+
+    // Safety sweep on fast scroll so nothing scrolled past can ever stay hidden
+    window.addEventListener("scroll", function () {
+      var curH = window.innerHeight || 800;
+      for (var i = toObserve.length - 1; i >= 0; i--) {
+        var el = toObserve[i];
+        if (!el.classList.contains("v38-sr-pending")) {
+          toObserve.splice(i, 1);
+          continue;
+        }
+        var r = el.getBoundingClientRect();
+        if (r.top < curH * 0.92) {
+          revealEl(el);
+          io.unobserve(el);
+          toObserve.splice(i, 1);
+        }
+      }
+    }, { passive: true });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initScrollReveal);
+  } else {
+    initScrollReveal();
+  }
+})();
 </script>
 
 </body></html>
