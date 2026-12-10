@@ -2743,7 +2743,7 @@ document.addEventListener("DOMContentLoaded", function () {
         '</form>' +
       '</div>' +
       '<button type="button" class="ai-chat-bubble v38-owl-btn" id="ai-chat-bubble" aria-expanded="false" aria-controls="ai-chat-window" aria-label="Otevřít asistenta Sovíka AI">' +
-        '<span class="v38-btn-inner"><img class="v38-btn-owl-img" src="' + rootRel + 'media-novinky/sova-tlacitko.webp" alt="Sovík AI"></span>' +
+        '<span class="v38-btn-inner"><img class="v38-btn-owl-img" src="' + rootRel + 'media-novinky/sova-tlacitko.webp?v=39" alt="Sovík AI"></span>' +
         '<span class="v38-btn-ai-pill">AI</span>' +
       '</button>' +
       '<a class="wa-phone-bubble" href="https://wa.me/420604353393?text=Dobr%C3%BD%20den%2C%20oz%C3%BDv%C3%A1m%20se%20ohledn%C4%9B%20slu%C5%BEeb%20Str%C3%A1%C5%BEce%20%C3%BArody." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp telefon">' +
@@ -3351,7 +3351,7 @@ document.addEventListener("DOMContentLoaded", function () {
           if (resp.ok && payload && typeof payload.reply === "string" && payload.reply.trim()) {
             if (typing.parentNode) typing.parentNode.removeChild(typing);
             bumpQuota();
-            if (statusEl) statusEl.textContent = "Gemini 3.5 Flash Lite online · Drony & 3D";
+            if (statusEl) statusEl.textContent = "Tvůj průvodce webovou stránkou a složbami.";
             var bAi = { role: "bot", text: payload.reply.trim(), jumps: localPlan.jumps || [] };
             state.messages.push(bAi);
             saveState(state);
@@ -3398,7 +3398,7 @@ document.addEventListener("DOMContentLoaded", function () {
         var preLand = new Image();
         preLand.src = rootRel + "media-novinky/sova-pristani-vetev.webp";
         var preBtn = new Image();
-        preBtn.src = rootRel + "media-novinky/sova-tlacitko.webp";
+        preBtn.src = rootRel + "media-novinky/sova-tlacitko.webp?v=39";
 
         var flyW = isMob ? 124 : 164;
         var flyH = isMob ? 70 : 92;
@@ -3445,7 +3445,7 @@ document.addEventListener("DOMContentLoaded", function () {
         flyImg.id = "v35-owl-img";
         flyImg.style.width = flyW + "px";
         flyImg.style.height = flyH + "px";
-        flyImg.src = rootRel + "media-novinky/sova-let.webp";
+        flyImg.src = rootRel + "media-novinky/sova-let.webp?v=39";
         flyImg.alt = "";
         flyStage.appendChild(flyImg);
         document.body.appendChild(flyStage);
